@@ -19,15 +19,23 @@ The figures below show timings of these libraries for matching the pattern =a?a?
 
 [[https://raw.githubusercontent.com/tdhock/regex-tutorial/master/figure-complexity-log.png]]
 
+See also the comparisons in
+[[https://journal.r-project.org/archive/2019/RJ-2019-050/index.html][The
+R Journal Paper "Comparing namedCapture with other R packages for
+regular expressions" by TD Hocking]].
+
 ** Coding project: re2r back on CRAN
 
-R package [[https://github.com/qinwf/re2r][re2r]] was implemented by Qin Wenfeng in R-GSOC'16 but was archived (removed from CRAN) recently, https://cloud.r-project.org/web/packages/re2r/
+R package [[https://github.com/qinwf/re2r][re2r]] was implemented by Qin Wenfeng in R-GSOC'16 but was
+archived (removed from CRAN) recently,
+https://cloud.r-project.org/web/packages/re2r/
 
-TODO MORE DETAILS
+The goal of this project is to get re2r back up on CRAN. That involves
+fixing the issues discussed here,
+https://github.com/qinwf/re2r/issues/22
 
-The goal of this project is to get re2r back up on CRAN. That involves fixing the issues discussed here, https://github.com/qinwf/re2r/issues/22
-
-Fixing some of the other open issues would be good as well, https://github.com/qinwf/re2r/issues
+Fixing some of the other open issues would be good as well,
+https://github.com/qinwf/re2r/issues
 
 ** Expected impact
 
@@ -46,9 +54,10 @@ not suffer from such attacks.
 
 ** Mentors
 
-Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and
-[[https://github.com/qinwf][Qin Wenfeng]] <mail@qinwenfeng.com> after completing at least
-one of the tests below.
+Please get in touch after completing at least one of the tests below.
+
+- EVALUATING MENTOR: [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> 
+- Co-mentor: [[https://github.com/qinwf][Qin Wenfeng]] <mail@qinwenfeng.com> 
 
 ** Tests
 
