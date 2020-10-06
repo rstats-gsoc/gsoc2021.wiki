@@ -1,0 +1,35 @@
+** Background
+
+[[https://github.com/Rdatatable/data.table][data.table]]is a powerful R package for data reading/manipulation/etc, and some of its features have been ported to the [[datatable][https://github.com/h2oai/datatable]] module for python. However there are several [[https://datatable.readthedocs.io/en/latest/manual/comparison_with_rdatatable.html#functions-in-r-data-table-not-yet-implemented][functions in R data.table that have not yet been implemented in python datatable]], including the [[https://www.rdocumentation.org/packages/data.table/versions/1.13.0/topics/melt.data.table][melt]] function for wide-to-long data reshaping.
+
+** Related work
+
+TODO pandas.
+
+** Coding project: melt for datatable
+
+Port melt C code to python. TODO
+
+** Expected impact
+
+This will be a huge benefit to users of python datatable.
+
+** Mentors
+
+Please get in touch after completing at least one of the tests below.
+
+- EVALUATING MENTOR: TODO
+- Co-mentor: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> 
+** Tests
+
+Do one or several --- doing more hard tests makes you more likely to
+be selected.
+- Easy: TODO
+- Medium: TODO
+- Hard: TODO
+
+** Solutions of tests
+
+Students, please post a link to your test results here.
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+  RESULTS.
