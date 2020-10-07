@@ -18,7 +18,7 @@ This will be a huge benefit to users of python datatable.
 
 Please get in touch after completing at least one of the tests below.
 
-- EVALUATING MENTOR: TODO
+- EVALUATING MENTOR: [[https://github.com/st-pasha][Pasha Stetsenko]] <stpasha@gmail.com>
 - Co-mentor: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> 
 ** Tests
 
