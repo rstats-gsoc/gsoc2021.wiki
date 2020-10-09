@@ -4,12 +4,13 @@ Students, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-| Proposal                     | Status/Results | Mentors               | Non-R languages? |
-|------------------------------+----------------+-----------------------+------------------|
-| [[MENTORS-COPY-THIS-TEMPLATE]]   |                |                       |                  |
-| [[re2r back on CRAN]]            | Need students  | TD Hocking, Q Wenfeng | C++              |
-| [[Animated interactive ggplots]] | Need students  | TD Hocking, F Khan    | JavaScript       |
-| [[Port melt to python datatable]] | Need students | TD Hocking, TODO | python, C |
+| Proposal                      | Status/Results | Mentors                 | Non-R languages? |
+|-------------------------------+----------------+-------------------------+------------------|
+| [[MENTORS-COPY-THIS-TEMPLATE]]    |                |                         |                  |
+| [[re2r back on CRAN]]             | Need students  | TD Hocking, Q Wenfeng   | C++              |
+| [[Animated interactive ggplots]]  | Need students  | TD Hocking, F Khan      | JavaScript       |
+| [[Port melt to python datatable]] | Need students  | TD Hocking, P Stetsenko | python, C        |
+| [[Binary segmentation]]           | Need students  | TD Hocking, TODO        | C, C++           |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
