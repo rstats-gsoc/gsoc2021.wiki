@@ -62,6 +62,8 @@ The goal is to code a new binary segmentation package that combines
 the useful features which are currently only available in either
 binsegRcpp or changepoint. It should
 
+- support observation-specific positive real weights for the cost
+  function.
 - support input of min segment length constraints.
 - support at least the same distributions as gfpop, ideally all of the
   distributions in changepoint as well.
