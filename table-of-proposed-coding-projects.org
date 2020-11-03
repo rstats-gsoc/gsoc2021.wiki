@@ -10,7 +10,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[re2r back on CRAN]]             | Need students  | TD Hocking, Q Wenfeng   | C++              |
 | [[Animated interactive ggplots]]  | Need students  | TD Hocking, F Khan      | JavaScript       |
 | [[Port melt to python datatable]] | Need students  | TD Hocking, P Stetsenko | python, C        |
-| [[Binary segmentation]]           | Need students  | TD Hocking, TODO        | C, C++           |
+| [[Binary segmentation]]           | Need students  | TD Hocking, R Killick   | C, C++           |
 | [[directlabels improvements]]     | Need students  | TD Hocking, TODO        | NA       |
 
 Project ideas have a 'Status' column which describes the current
