@@ -97,6 +97,7 @@ Please get in touch after completing at least one of the tests below.
 
 - EVALUATING MENTOR: TODO
 - Co-mentor: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> 
+- Co-mentor: [[https://github.com/rkillick][Rebecca Killick]] <r.killick@lancs.ac.uk>
 
 ** Tests
 
