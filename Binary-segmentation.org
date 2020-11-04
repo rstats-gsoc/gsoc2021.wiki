@@ -18,20 +18,20 @@ genomics, etc). Its asymptotic complexity for N data and K segments is
   mean with constant variance, Normal change in mean and variance,
   Poisson change in mean and variance, etc). It supports input of min
   segment length constraints. Its quadratic O(K^2) output size (K x K
-  changepoint matrix) can be prohibitive for large K. It outputs model
-  parameters (e.g., segment means) for only the selected model (but
-  does not support output of parameters for all models from 1 to K
-  segments).
+  changepoint matrix) can be prohibitive for large K. It outputs
+  segment-specific model parameters (e.g., segment means) for only the
+  selected model (but does not support output of segment-specific
+  parameters for all models from 1 to K segments).
 - [[https://github.com/tdhock/binsegRcpp][binsegRcpp::binseg_normal]] uses C++ code that computes binary
   segmentation for only one statistical model (Normal change in mean
   with constant variance). It does not support input of min segment
   length constraints. Its linear O(K) output size (data table with K
-  rows) works even for very large K. Using this output it supports
-  computing parameters for any models from 1 to K segments. In
-  addition it uses a [[http://www.cplusplus.com/reference/set/multiset/][std::multiset]] from the C++ Standard Template
-  Library for efficient storage/lookup of split candidates, and it
-  uses an object-oriented design with various classes that help avoid
-  repetition.
+  rows) works even for very large K. Using this output the [[https://github.com/tdhock/binsegRcpp/blob/master/R/binseg_normal.R#L82][coef]] method
+  supports computing segment-specific parameters (e.g., segment means)
+  for any models from 1 to K segments. In addition it uses a
+  [[http://www.cplusplus.com/reference/set/multiset/][std::multiset]] from the C++ Standard Template Library for efficient
+  storage/lookup of split candidates, and it uses an object-oriented
+  design with various classes that help avoid repetition.
 - [[https://github.com/vrunge/gfpop][gfpop::gfpop]] uses C++ code to compute optimal segmentation for
   various statistical models. It is optimal in the sense of the
   distribution-specific loss function -- it is guaranteed to compute
@@ -46,19 +46,19 @@ genomics, etc). Its asymptotic complexity for N data and K segments is
 Overall we have the following table which compares the features of the
 binary segmentation packages:
 
-| Feature        | changepoint | binsegRcpp |
-|----------------+-------------+------------|
-| distributions  | many        | one        |
-| min seg length | yes         | no         |
-| output size    | quadratic   | linear     |
-| output params  | one model   | all models |
+| Feature               | changepoint | binsegRcpp |
+|-----------------------+-------------+------------|
+| distributions         | many        | one        |
+| min seg length        | yes         | no         |
+| output size           | quadratic   | linear     |
+| output segment params | one model   | all models |
 
 So changepoint has some advantages, and binsegRcpp has other
 strengths.
 
-** Coding project: new binary segmentation package
+** Coding project: new BinarySegmentation package
 
-The goal is to code a new binary segmentation package that combines
+The goal is to code a new BinarySegmentation package that combines
 the useful features which are currently only available in either
 binsegRcpp or changepoint. It should
 
@@ -71,6 +71,11 @@ binsegRcpp or changepoint. It should
   candidates.
 - use an object-oriented design with various classes that help avoid
   repetition.
+- for max number of segments = K, output data table with O(K) rows
+  (one per model size), which includes segment-specific model
+  parameters (e.g., segment means), with a coef method for converting
+  that output to a data table with one row per segment.
+
 
 The source code for computing the distribution-specific loss function
 in the changepoint package is in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][src/cost_general_functions.c]]. The
