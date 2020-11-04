@@ -71,7 +71,7 @@ binsegRcpp or changepoint. It should
   candidates.
 - use an object-oriented design with various classes that help avoid
   repetition.
-- for max number of segments = K, output data table with O(K) rows
+- for max number of segments = K, output data table with K rows
   (one per model size), which includes segment-specific model
   parameters (e.g., segment means), with a coef method for converting
   that output to a data table with one row per segment.
