@@ -129,4 +129,4 @@ Students, please post a link to your test results here.
 
 | S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
 |---|---|---|---|
-| 1 | Avinal Kumar | https://github.com/avinal | https://github.com/avinal/rstats-test.git | 
+| 1 | Avinal Kumar | [avinal](https://github.com/avinal) | [avinal/rstats-test](https://github.com/avinal/rstats-test.git) | 
