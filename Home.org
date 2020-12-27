@@ -21,17 +21,16 @@ In short, each student selected for a GSoC project will get paid to work on an R
 See: [[table of proposed coding projects]]
 ** Status and Timeline
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: (TODO)
-| When | What                                                                   |
-|------+------------------------------------------------------------------------|
-|      | List of accepted orgs published                                        |
-|      | Student applications due                                               |
-|      | Student slot requests due from Org Admins                              |
-|      | Student Project selections due from Org Admins                         |
-|      | Accepted students/projects announced                                   |
-|      | Community bonding period                                               |
-|      | Student coding period                                                  |
-|      | Phase 1 evals                                                          |
-|      | Phase 2 evals                                                          |
-|      | Students submit project along with final evaluation of their mentor(s) |
-|      | Mentors submit final evaluations of students                           |
-|      | Passing students/projects announced                                    |
+| When            | What                                                                    |
+|-----------------+-------------------------------------------------------------------------|
+| Feb 19          | Org app deadline                                                        |
+| Apr 13          | Student applications due                                                |
+| May 3           | Student slot requests due from Org Admins                               |
+| May 13          | Student Project selections due from Org Admins                          |
+| May 17          | Accepted students/projects announced                                    |
+| May 17 - June 7 | Community bonding period                                                |
+| June 7 - Aug 23 | Student coding period                                                   |
+| July 16         | Phase 1 evals due                                                       |
+| Aug 23          | Students submit project alonga with final evaluation of their mentor(s) |
+| Aug 30          | Mentors submit final evaluations of students                            |
+
