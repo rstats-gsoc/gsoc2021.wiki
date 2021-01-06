@@ -111,10 +111,14 @@ be selected.
   profile.id=4, chromosome=2 (y=logratio, x=position). Use either
   changepoint or binsegRcpp to compute binary segmentation models up
   to 5 segments (change in mean, normal distribution), then plot those
-  segment means and changepoints on top of the data.
+  segment means and changepoints on top of the data. Try using a
+  ggplot with facet_grid(segments ~ .) to show each number of segments
+  in a different panel from top to bottom, as shown in [[http://members.cbio.mines-paristech.fr/~thocking/change-tutorial/Supervised.html#changepoint-models-of-increasing-complexity][my Supervised
+  changepoint detection tutorial]].
 - Medium: Use the other package (binsegRcpp or changepoint) to compute
   models up to 5 segments for the same data set. Are the changepoints
-  the same? Are the loss values the same?
+  the same? Are the loss values the same? (make ggplots that answer
+  these two questions)
 - Hard 1: Implement [[https://en.wikipedia.org/wiki/Negative_binomial_distribution][Negative Binomial]] loss function in C code using the
   same arguments as in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][changepoint/src/cost_general_functions.c]]. 
 - Hard 2: Fork binsegRcpp and modify [[https://github.com/tdhock/binsegRcpp/blob/master/src/binseg_normal.cpp][src/binseg_normal.cpp]] so that it
