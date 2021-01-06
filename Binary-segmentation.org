@@ -11,6 +11,9 @@ genomics, etc). Its asymptotic complexity for N data and K segments is
   two segments of very different sizes (e.g., splitting 100 data
   points into 99 and 1).
 
+For a more detailed theoretical description of the algorithm see
+[[https://arxiv.org/abs/1801.00718][Truong et al., arXiv:1801.00718]].
+
 ** Related work
 
 - [[https://github.com/rkillick/changepoint][changepoint::cpt.mean(method="BinSeg")]] uses C code that can compute
@@ -119,13 +122,17 @@ be selected.
   models up to 5 segments for the same data set. Are the changepoints
   the same? Are the loss values the same? (make ggplots that answer
   these two questions)
-- Hard 1: Implement [[https://en.wikipedia.org/wiki/Negative_binomial_distribution][Negative Binomial]] loss function in C code using the
-  same arguments as in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][changepoint/src/cost_general_functions.c]]. 
+- Hard 1: Begin by deriving the math/equation for the [[https://en.wikipedia.org/wiki/Negative_binomial_distribution][Negative
+  Binomial]] loss function, based on that wikipedia article. Then
+  implement that loss function in C code using the same arguments as
+  in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][changepoint/src/cost_general_functions.c]].
 - Hard 2: Fork binsegRcpp and modify [[https://github.com/tdhock/binsegRcpp/blob/master/src/binseg_normal.cpp][src/binseg_normal.cpp]] so that it
   computes change in mean and variance (instead of change of mean with
-  constant variance). Use it to compute changepoints for the same
-  neuroblastoma data set, and verify that the result is the same as
-  the result of changepoint::cpt.meanvar.
+  constant variance). You can refer to the existing implementation of
+  this loss function in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][changepoint/src/cost_general_functions.c]]
+  (meanvar_norm). Use your new implementation/package to compute
+  changepoints for the same neuroblastoma data set, and verify that
+  the result is the same as the result of changepoint::cpt.meanvar.
 
 ** Solutions of tests
 
