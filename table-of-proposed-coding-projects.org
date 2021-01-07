@@ -12,6 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Port melt to python datatable]] | Need students  | P Stetsenko, TD Hocking | python, C        |
 | [[Binary segmentation]]           | Need students  | TD Hocking, R Killick   | C, C++           |
 | [[directlabels improvements]]     | Need students  | TD Hocking, TODO        | NA       |
+| [[Improvements to nls()]]         | Need students  | J C Nash, TODO          | Possibly C, Fortran       |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
