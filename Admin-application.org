@@ -17,14 +17,9 @@ The number of mentors will probably be the same as in previous years,
 between 20 and 40 depending on how many project proposals are
 submitted. 
 
-We expect that mentors will be self-motivated to stay engaged with
-their students throughout GSOC. The main reason why is that mentors
-volunteer their time to create project proposals on our wiki page, and
-they are usually looking for students to help writing code, tests, and
-documentation for new or existing packages. One example from 2018
-is Alex Drouin, who volunteered to mentor the successful Max Margin Interval Tree project, which implemented a machine learning model proposed in 2017 and originally coded in Python.
+We expect that mentors will be self-motivated to stay engaged with their students throughout GSOC. The main reason is that mentors volunteer their time to create project proposals on our wiki page, and they are usually looking for students to help write code, tests, and documentation for new or existing packages. One example from 2018 is Alex Drouin, who volunteered to mentor the successful Max Margin Interval Tree project, which implemented a machine learning model proposed in 2017 and originally coded in Python.
 
-Finally we require each student/project to designate an "EVALUATING MENTOR" which will be held responsible for submitting the monthly student evals. Evaluating mentors who fail to submit evals will be penalized (e.g. not be allowed to mentor in future editions of R-GSOC).
+Finally we require each student/project to designate an "EVALUATING MENTOR" which will be held responsible for submitting the monthly student evals. Evaluating mentors who fail to submit evaluations will be penalized (e.g. not be allowed to mentor in future editions of R-GSOC).
 
 ** How will you help your students stay on schedule to complete their projects?
 
@@ -58,7 +53,7 @@ Another example is Qin Wenfeng who coded re2r in GSOC2016,
 and is now the primary maintainer of https://rweekly.org/
 Another example is Marlin Na who coded the TnT interactive genome browser R package in GSOC2017, 
 and proposed a new project about symbolic computation for GSOC2018. 
-Finally, Vivek Kumar was a student in GSOC2018 and is now an admin/mentor for GCI2019.
+Finally, Vivek, Vijay and Narayani participated in GSoC as students and now are admin/mentor(s).
 
 ** Has your org been accepted as a mentoring org in Google Summer of Code before? 
 
@@ -66,7 +61,7 @@ Yes
 
 ** Which years did you participate?
 
-2008-2018
+2008-2020
 
 ** For each year you have participated, provide counts of successful and total students.
 
@@ -125,7 +120,7 @@ data science, visualization, statistics, graphics, machine learning
 
 ** ideas list
 
-https://github.com/rstats-gsoc/gsoc2020/wiki/table-of-proposed-coding-projects
+https://github.com/rstats-gsoc/gsoc2021/wiki/table-of-proposed-coding-projects
 
 ** Short description
 
@@ -176,7 +171,7 @@ bioinformatics.
 
 ** Mailing list 
 
-https://github.com/rstats-gsoc/gsoc2020/wiki
+Google Group gsoc-r@googlegroups.com 
 
 ** General email
 
