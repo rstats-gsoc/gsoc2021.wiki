@@ -123,7 +123,7 @@ be selected.
   the same? Are the loss values the same? (make ggplots that answer
   these two questions)
 - Hard 1: Begin by deriving the math/equation for the [[https://en.wikipedia.org/wiki/Negative_binomial_distribution][Negative
-  Binomial]] loss function, based on that wikipedia article. Then
+  Binomial]] loss function, based on that wikipedia article (and/or [[https://github.com/vrunge/gfpop/blob/master/src/Cost.cpp][implementation in gfpop C++ code]]). Then
   implement that loss function in C code using the same arguments as
   in [[https://github.com/rkillick/changepoint/blob/master/src/cost_general_functions.c][changepoint/src/cost_general_functions.c]].
 - Hard 2: Fork binsegRcpp and modify [[https://github.com/tdhock/binsegRcpp/blob/master/src/binseg_normal.cpp][src/binseg_normal.cpp]] so that it
