@@ -60,17 +60,65 @@ MENTORS:
 	and numerical computing.
 - Other Mentor: ?? to be arranged
 
-## Tests -- (TBA -- in process)
+## Tests 
 
-- Easy: 
+Some data for the tests.
 
+```
+time          y
+    5  0.0074203
+    6  0.3188325
+    7  0.2815891
+    8 -0.3171173
+    9 -0.0305409
+   10  0.2266773
+   11 -0.0216102
+   12  0.2319695
+   13 -0.1082007
+   14  0.2246899
+   15  0.6144181
+   16  1.1655192
+   17  1.8038330
+   18  2.7644418
+   19  4.1104270
+   20  5.0470456
+   21  6.1896092
+   22  6.4128618
+   23  7.2974793
+   24  7.8965245
+   25  8.4364991
+   26  8.8252770
+   27  8.9836204
+   28  9.6607736
+   29  9.1746182
+   30  9.5348823
+   31 10.0421165
+   32  9.8477874
+   33  9.2886090
+   34  9.3169916
+   35  9.6270209
+```
 
+### Easy: 
 
-- Medium: 
+Estimate, or try to estimate, a logistic sigmoid growth curve to this data.
 
+### Medium: 
 
-- Hard: 
+Estimate, or try to estimate, the alternative form of the 3 parameter logistic
+growth curve
 
+$$ y = a / (1 + b * exp(-c * time)) $$
+Can you explain why this is more difficult to estimate?
 
-## Solutions of tests
+### Hard: 
 
+Convert the problem to one that uses a **function** for the residuals (and ideally
+the Jacobian) and solve
+the nonlinear least squares problem with a suitable tool from packages `nlsr` and
+`minpack.lm`. 
+
+Show how to do this with both analytic Jacobian and one or more approximations.
+
+The Evaluating Mentor has prepared solutions to each of the tests to verify
+that they are doable.
