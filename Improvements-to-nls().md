@@ -123,7 +123,7 @@ Show how to do this with both analytic Jacobian and one or more approximations.
 The Evaluating Mentor has prepared solutions to each of the tests to verify
 that they are doable.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
 
