@@ -106,9 +106,10 @@ Estimate, or try to estimate, a logistic sigmoid growth curve to this data.
 ### Medium: 
 
 Estimate, or try to estimate, the alternative form of the 3 parameter logistic
-growth curve
+growth curve  (The following Latex form may not show up on Github.)
 
 $$ y = a / (1 + b * exp(-c * time)) $$
+
 Can you explain why this is more difficult to estimate?
 
 ### Hard: 
@@ -129,6 +130,8 @@ Students, please post a link to your test results here.
 
 
 | S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
+
 |-------+--------------+----------------+-------------------|
+
 |     1 |              |                |                   |
 
