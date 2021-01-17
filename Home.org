@@ -8,7 +8,7 @@ with R should
 - first please read the [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] so you know how GSOC works,
 - then join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to write your GSOC project idea in the text box "You can send additional information to the manager by filling in the text box below" -- we have a policy of rejecting applicants who leave it blank).
 ** Overview of GSOC
-In short, each student selected for a GSoC project will get paid to work on an R package for 3 months during the summer:
+In short, each student selected for a GSoC project will get paid to work on an R package for 10 weeks during the summer:
 - Mentors can [[table of proposed coding projects][add projects]] to give ideas to students.
 - Students should look at the [[table of proposed coding projects][list of projects]] to see if any project interests them. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal’s wiki page. Then email the project mentors to express your interest, and describe any prior experience. 
 - After opening communication with project mentors, each student must write an application with a detailed timeline, following our [[application template]]. Successful applications are shared with mentors for feedback before submission of a final application on [[https://summerofcode.withgoogle.com/][Google]].
