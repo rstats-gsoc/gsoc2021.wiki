@@ -23,6 +23,7 @@ See: [[table of proposed coding projects]]
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: (TODO)
 | When            | What                                                                    |
 |-----------------+-------------------------------------------------------------------------|
+| Jan 29          | Mentoring organizations can begin submitting applications to Google     |
 | Feb 19          | Org app deadline                                                        |
 | Apr 13          | Student applications due                                                |
 | May 3           | Student slot requests due from Org Admins                               |
