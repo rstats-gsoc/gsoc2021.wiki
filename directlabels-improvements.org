@@ -6,8 +6,8 @@ ggplot2.
 
 ** Related work
 
-- https://exts.ggplot2.tidyverse.org/gallery/
-- https://github.com/slowkow/ggrepel
+- [[https://exts.ggplot2.tidyverse.org/gallery/]]
+- [[https://github.com/slowkow/ggrepel]]
 
 ** Coding project: directlabels improvements
 
@@ -17,7 +17,7 @@ directlabels.
   and has not been re-built in years. One goal would be to create
   software for automatic generation of a new doc web site on [[https://pages.github.com/][GitHub
   Pages]].
-- Add directlabels to https://exts.ggplot2.tidyverse.org/gallery/ 
+- Add directlabels to [[https://exts.ggplot2.tidyverse.org/gallery/]]
 - Right now directlabels works by creating a custom grid grob (dlgrob)
   with a drawDetails method (drawDetails.dlgrob), see
   [[https://github.com/tdhock/directlabels/blob/master/R/positioning.functions.R][positioning.functions.R]] for the code. We should instead use the new
