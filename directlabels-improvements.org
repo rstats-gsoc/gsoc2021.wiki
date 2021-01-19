@@ -49,10 +49,8 @@ documentation and tests.
 
 Please get in touch after completing at least one of the tests below.
 
-- EVALUATING MENTOR: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> 
-- Co-mentor: any interested student needs to find a co-mentor, perhaps
-  by contacting a Maintainer of a package that
-  Suggests/Imports/Depends on directlabels.
+- EVALUATING MENTOR: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> is the maintainer of directlabels.
+- Co-mentor: [[https://github.com/bbolker/][Ben Bolker]] <bbolker@gmail.com> is a directlabels user with extensive R package development and GSOC mentorship experience.
 
 ** Tests
 
