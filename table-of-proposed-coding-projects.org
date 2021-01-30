@@ -13,6 +13,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Binary segmentation]]           | Need students  | TD Hocking, R Killick   | C, C++           |
 | [[directlabels improvements]]     | Need students  | TD Hocking, TODO        | NA       |
 | [[Improvements to nls()]]         | Need students  | J C Nash, TODO          | Possibly C, Fortran       |
+| [[R Community Explorer]]          | Need students  | Ben Ubah, Rick Pack     | Javascript       |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
