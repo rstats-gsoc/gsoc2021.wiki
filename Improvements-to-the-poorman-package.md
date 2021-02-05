@@ -25,7 +25,7 @@ If successful, {poorman} will be closer to its goal of being able to run {dplyr}
 # Mentors
 
 * EVALUATING MENTOR: Nathan Eastwood, nathan.eastwood@icloud.com. Nathan is the author of {poorman} and has been coding in R since 2009.
-* Co-mentor: TBC
+* Co-mentor: Justin Shea, justin.shea@gmail.com
 
 # Tests
 
