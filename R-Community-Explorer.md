@@ -1,19 +1,15 @@
 # Background
 
-The R language boasts of a very large, active, and diverse global community that is the central hub of its
-ecosystem. While many aspects of the R ecosystem are continuously expanding in popularity, the R language might have faced biases in language rankings from a more comprehensive perspective. A data-driven exploration of the R ecosystem would be helpful to allow users and onlookers accurately judge trends by themselves.
+The R language has a very large, active, and diverse global community that is the core of its
+ecosystem. While many aspects of the R ecosystem are continuously expanding in popularity, the R language may have been adversely affected in language rankings because of underestimations of its use. The "[R Community Explorer](https://benubah.github.io/r-community-explorer/gsoc.html)" developed during Google Summer of Code 2019 offers a data-driven exploration of the R ecosystem that helps current and potential users accurately assess growth trends.
 
-As more sub-communities and diverse members are added to the R community, and newer tools are developed, it seems 
-important to monitor several important developments around the R ecosystem in a data-driven manner.
-Some of these developments exists around the kind of packages that are most frequently downloaded from CRAN over the 
-years. Another development is around the trending R topics of interest on Twitter for #rstats users. 
-GitHub being very popular for hosting open source projects could help provide insights to what R users are more 
-interested in over time.
+As more sub-communities and diverse members are added to the R community, and newer tools developed, continuous monitoring of developments within the R ecosystem will help potential contributors get involved.
+
+Among the developments are R packages, which we would like to add to the "[R Community Explorer](https://benubah.github.io/r-community-explorer/gsoc.html)", including the summary of those most frequently downloaded from CRAN. While the top packages are summarized on this [rdocumentation.org website](https://www.rdocumentation.org/trends), we would like to add a summary to the R Community Explorer in pursuit of a central location for understanding the R ecosystem. Tracking topics of interest on Twitter among #rstats users will also facilitate engagement and understanding of usage growth patterns. Finally, tracking GitHub activity within the R ecosystem will advance this effort given its popularity as a host for open source projects.
 
 # Related work
 
-[R Community Explorer](https://github.com/benubah/r-community-explorer) began in 2019 as a GSoC project that focused on aggregating information regarding R User Groups, R-Ladies Chapters and R-GSoC projects and building static dashboards that
-render these information via interactive visualization and data-widgets. However, R Community Explorer is still far from being a complete exploration of the R community. Many aspects of the R ecosystem like Twitter, GitHub, CRAN, Google Code-In, R Events, etc still require data-driven exploration to give a larger picture of the growth and popularity of the R language.
+[R Community Explorer](https://github.com/benubah/r-community-explorer) began in 2019 as a GSoC project that focused on aggregating information about R User Groups, R-Ladies Chapters and R-GSoC projects. The dashboard's static dashboards render this information via interactive visualizations and data-widgets. However, R Community Explorer is still far from being a complete exploration of the R community. Many aspects of the R ecosystem including Twitter, GitHub, CRAN, Google Code-In, and R Events (e.g., conferences like [rstudio::global](https://global.rstudio.com/student/catalog)) remain valuable potential additions.
 
 # Details of your coding project
 
