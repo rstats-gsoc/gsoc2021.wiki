@@ -19,11 +19,11 @@ Some examples:
 
 *   investigate further vectorizing algorithm internals
 
-*   modify underlying C++ code to allow  _ancestral lines_ to be tracked (that is, to keep track of the indices selected in resampling to allow the genealogy associated with the particle filter to be tracked). Aside from being of indepent interest, this information is required to allow certain advanced SMC algorithms to be implemented -- the [particle Gibbs algorithm](http://www.stats.ox.ac.uk/~doucet/Fandrieu_doucet_holenstein_PMCMC.pdf) for example.
+*   modify underlying C++ code to allow  _ancestral lines_ to be tracked (that is, to keep track of the indices selected in resampling to allow the genealogy associated with the particle filter to be tracked). Aside from being of independent interest, this information is required to allow certain advanced SMC algorithms to be implemented -- the [particle Gibbs algorithm](http://www.stats.ox.ac.uk/~doucet/Fandrieu_doucet_holenstein_PMCMC.pdf) for example.
 
 * provide additional template support for _conditional_ sequential Monte Carlo algorithms as a necessary step towards supporting those inferential schemes which make use of them
 
-* include support for [backward/ancestor sampling](user.it.uu.se/~thosc112/pubpdf/lindstens2013-2.pdf) and the [particle smoothing algorithms](https://link.springer.com/article/10.1007/s10463-009-0236-2) by making use of theses ancestor indices and conditional SMC algorithms
+* include support for [backward/ancestor sampling](user.it.uu.se/~thosc112/pubpdf/lindstens2013-2.pdf) and the [particle smoothing algorithms](https://link.springer.com/article/10.1007/s10463-009-0236-2) by making use of these ancestor indices and conditional SMC algorithms
 
 * provide exemplar particle Gibbs and iterated [conditional SMC smoothing algorithms](https://www.sciencedirect.com/science/article/pii/S2405896315028815)
 
