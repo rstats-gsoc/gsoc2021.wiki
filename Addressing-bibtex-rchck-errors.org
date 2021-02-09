@@ -1,6 +1,6 @@
 ** Background
 
-Bibliographies are a time honored tradition of scholarly work. They provide a meaningful reference overview of the research that has gone into a new paper, algorithm, or talk. Moreover, as Isaac Newton once remarked, "if I have seen further it is by standing on the shoulders of Giants tools for parsing loosely structured text data." 
+Bibliographies are a time honored tradition of scholarly work. They provide a meaningful reference overview of the research that has gone into a new paper, algorithm, or talk. Moreover, as Isaac Newton once remarked, "if I have seen further it is by standing on the shoulders of Giants." Without being able to cite the past, the future is bound to repeat it unintentionally.
 
 
 ** Coding project: Fixing bibtex
