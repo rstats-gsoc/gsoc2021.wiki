@@ -10,11 +10,11 @@ https://cloud.r-project.org/web/packages/bibtex/][package on CRAN]]. In Fall 202
 
 The goal of this project is to fix the underlying memory issues as outlined in: 
 
-https://github.com/ropensci/bibtex/issues/33
+<https://github.com/ropensci/bibtex/issues/33>
 
 Tackling other feature requests is also of interest: 
 
-https://github.com/ropensci/bibtex/issues
+<https://github.com/ropensci/bibtex/issues>
 
 ** Expected impact
 
