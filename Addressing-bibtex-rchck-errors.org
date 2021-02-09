@@ -5,8 +5,8 @@ Bibliographies are a time honored tradition of scholarly work. They provide a me
 
 ** Coding project: Fixing bibtex
 
-R package [[https://github.com/ropensci/bibtex][bibtex]] was implemented by [[https://github.com/romainfrancois][Romain François]] back in 2009. However, the package has a few compiled code errors that the maintainer did not have time to address and, thus, is now an "ORPHANED" [[
-https://cloud.r-project.org/web/packages/bibtex/][package on CRAN]]. In Fall 2020, the project was moved over into rOpenSci. 
+R package [[https://github.com/ropensci/bibtex][bibtex]] was implemented by [[https://github.com/romainfrancois][Romain François]] back in 2009. However, the package has a few compiled code errors that the maintainer did not have time to address and, thus, is now an "ORPHANED" 
+[[https://cloud.r-project.org/web/packages/bibtex/][package on CRAN]]. In Fall 2020, the project was moved over into rOpenSci. 
 
 The goal of this project is to fix the underlying memory issues as outlined in: 
 
