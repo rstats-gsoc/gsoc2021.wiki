@@ -35,16 +35,20 @@ A successful project will lead to a more stable, more feature complete package a
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING Mentor: [Adam Johansen](http://go.warwick.ac.uk/amjohansen/) is an expert in SMC and has previous GSOC experience with the R Project in 2018-19. 
+- [Adam Johansen](http://go.warwick.ac.uk/amjohansen/) is an expert in SMC and has previous GSOC experience with the R Project in 2018-19. 
 - [Dirk Eddelbuettel](http://dirk.eddelbuettel.com/) is an an experienced open source software developer and maintainer of numerous R packages including Rcpp and has extensive prior experience with GSOC.
-- [Leah South](https://staff.qut.edu.au/staff/l1.south) is an expert in SMC and has previous GSOC experience with the R Project in 2018-19.
+- EVALUATING Mentor: [Leah South](https://staff.qut.edu.au/staff/l1.south) is an expert in SMC and has previous GSOC experience with the R Project in 2018-19.
 
 All of these mentors have contributed to the RcppSMC project.
 
 ## Tests 
-- Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
-- Medium: implement an SMC algorithm of your choice using the RcppSMC package. Turn your code into an R package that passes the `R CMD check --as-cran` test.
-- Hard: fork the RcppSMC repository; address one of the [outstanding simple issues](https://github.com/rcppsmc/rcppsmc/issues/31) and submit a pull request containing your solution.
+* Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
+* Medium: implement an SMC algorithm of your choice using the RcppSMC package. Turn your code into an R package that passes the `R CMD check --as-cran` test.
+* Hard: Fork the RcppSMC repository and submit a pull request containing your solution to one of the following tasks:
+    + Address one of the [outstanding simple issues](https://github.com/rcppsmc/rcppsmc/issues/31).
+    + Create a parameter object so that algorithm parameters can be stored and their history can be tracked.
+    + Allow for proper deep copies of pAdapt and adaptBelong.
+
 
 ## Solutions of tests
 
