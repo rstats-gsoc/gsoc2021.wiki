@@ -11,12 +11,12 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Animated interactive ggplots]]  | Need students  | TD Hocking, F Khan      | JavaScript       |
 | [[Port melt to python datatable]] | Need students  | P Stetsenko, TD Hocking | python, C        |
 | [[Binary segmentation]]           | Need students  | TD Hocking, R Killick   | C, C++           |
-| [[directlabels improvements]]     | Need students  | TD Hocking, TODO        | NA       |
-| [[Improvements to nls()]]         | Need students  | J C Nash, TODO          | Possibly C, Fortran       |
+| [[directlabels improvements]]     | Need students  | TD Hocking, Ben Bolker  | NA               |
+| [[Improvements to nls()]]         | Need students  | J C Nash, TBD          | Possibly C, Fortran       |
 | [[R Community Explorer]]          | Need students  | Ben Ubah, Rick Pack     | Javascript       |
 | [[Improvements to the poorman package]] | Need students | Nathan Eastwood, J. Shea | NA |
 | [[RcppSMC Development]] | Needs students |  Adam Johansen, Dirk Eddelbuettel, Leah South | C++, Rcpp |
-| [[Addressing bibtex rchck errors]] | Needs students |  James Balamuta, TODO | C|
+| [[Addressing bibtex rchck errors]] | Needs students |  James Balamuta, TBD | C|
 | [[marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]] | Needs students | Henrik Bengtsson, TBD | NA |
 
 Project ideas have a 'Status' column which describes the current
