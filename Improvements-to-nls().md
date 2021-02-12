@@ -58,7 +58,9 @@ MENTORS:
 	over a decade. One of the creators of packages nlsr and optimx
 	among others, and author of several books on nonlinear optimization
 	and numerical computing.
-- Other Mentor: ?? to be arranged
+- Other Mentors:
+        Hans W. Borchers, hwborchers@mail.com. I have been a mentor and
+        co-mentor for several R-GSoC projects during the last years.
 
 ## Tests 
 
