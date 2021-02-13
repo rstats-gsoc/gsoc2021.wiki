@@ -54,8 +54,7 @@ Students, please email the results of your tests to the mentors and add a link t
 
 Brian Peterson: brian@braverock.com  
 Justin M. Shea: jshea@roosevelt.edu  
-Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
-Soumya Kalra: sokal1456@gmail.com
+Peter Carl: pcarl@gsb.uchicago.edu
 
 
 ## Note on Proposals
