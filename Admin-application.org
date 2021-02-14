@@ -7,6 +7,11 @@ several thousand add-on packages and a number of tools and information
 channels, mostly web-based. We expect to develop some R packages and
 enhance R’s web presence, as we have done in previous years with GSOC.
 
+** What would your org consider to be a successful summer?
+
+We expect to have between 20 to 40 mentors on board and we would strive 
+to have all students completing the program successfully.
+
 ** How many potential mentors have agreed to mentor this year?
 
 20+
@@ -63,9 +68,18 @@ Yes
 
 2008-2020
 
+** How many students did your org accept for 2020?
+20
+
+** How many of your org's 2020 students have been active in your community in the past 60 days?
+15
+
 ** For each year you have participated, provide counts of successful and total students.
 
-Historically we have had very few failures. For example in 2011 we failed 1/14 students and in 2012 we failed 1/16 students. In 2013-2016 we instituted a policy of at least two mentors per student, and we saw the failure rate drop to zero, even though there were more students than ever (24 in 2015, 22 in 2016). In 2017-2019 we had to fail a few students who decided to do full time jobs or summer course loads instead of GSOC.
+Historically we have had very few failures. For example in 2011 we failed 1/14 students and in 2012 we failed 1/16 students. In 2013-2016 we instituted a policy of at least two mentors per student, and we saw the failure rate drop to zero, even though there were more students than ever (24 in 2015, 22 in 2016). In 2017-2019 we had to fail a few students who decided to do full time jobs or summer course loads instead of GSOC. In 2020 we had all students completing the program successfully.
+
+** If your org has applied for GSoC before but not been accepted, select the years:
+NIL
 
 ** What year was your project started? 
 
@@ -74,6 +88,9 @@ Historically we have had very few failures. For example in 2011 we failed 1/14 s
 ** Where does your source code live?
 
 Most packages are developed on GitHub (under their authors' accounts) and then submitted to CRAN for releases and official distribution https://cran.r-project.org/ The base R source code is also distributed on CRAN.
+
+** Is your organization part of any government?
+No
 
 ** Anything else we should know?
 
