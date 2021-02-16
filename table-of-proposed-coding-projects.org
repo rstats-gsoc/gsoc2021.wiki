@@ -4,25 +4,25 @@ Students, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-| Proposal                      | Status/Results | Mentors                 | Non-R languages? |
-|-------------------------------+----------------+-------------------------+------------------|
-| [[MENTORS-COPY-THIS-TEMPLATE]]    |                |                         |                  |
-| [[re2r back on CRAN]]             | Need students  | TD Hocking, Q Wenfeng   | C++              |
-| [[Animated interactive ggplots]]  | Need students  | TD Hocking, F Khan      | JavaScript       |
-| [[Port melt to python datatable]] | Need students  | P Stetsenko, TD Hocking | python, C        |
-| [[Binary segmentation]]           | Need students  | TD Hocking, R Killick   | C, C++           |
-| [[directlabels improvements]]     | Need students  | TD Hocking, Ben Bolker  | NA               |
-| [[Improvements to nls()]]         | Need students  | J C Nash, TBD          | Possibly C, Fortran       |
-| [[R Community Explorer]]          | Need students  | Ben Ubah, Rick Pack     | Javascript       |
-| [[Improvements to the poorman package]] | Need students | Nathan Eastwood, J. Shea | NA |
-| [[RcppSMC Development]] | Needs students |  Adam Johansen, Dirk Eddelbuettel, Leah South | C++, Rcpp |
-| [[Addressing bibtex rchck errors]] | Needs students |  James Balamuta, TBD | C|
-| [[marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]] | Needs students | Henrik Bengtsson, TBD | NA |
-| [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson | NA |
+| Proposal                                    | Status/Results     | Mentors                                      | Non-R languages?    |
+|---------------------------------------------+--------------------+----------------------------------------------+---------------------|
+| [[MENTORS-COPY-THIS-TEMPLATE]]                  |                    |                                              |                     |
+| [[re2r back on CRAN]]                           | Need student       | TD Hocking, Q Wenfeng                        | C++                 |
+| [[Animated interactive ggplots]]                | Need student       | TD Hocking, F Khan                           | JavaScript          |
+| [[Port melt to python datatable]]               | Need student       | P Stetsenko, TD Hocking                      | python, C           |
+| [[Binary segmentation]]                         | Need student       | TD Hocking, R Killick                        | C, C++              |
+| [[directlabels improvements]]                   | Need student       | TD Hocking, Ben Bolker                       | NA                  |
+| [[Improvements to nls()]]                       | Need student       | J C Nash, TBD                                | Possibly C, Fortran |
+| [[R Community Explorer]]                        | Need student       | Ben Ubah, Rick Pack                          | Javascript          |
+| [[Improvements to the poorman package]]         | Need student       | Nathan Eastwood, J. Shea                     | NA                  |
+| [[RcppSMC Development]]                         | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South | C++, Rcpp           |
+| [[Addressing bibtex rchck errors]]              | Need student       | James Balamuta, TBD                          | C                   |
+| [[marshal: Saving and Loading Objects]]         | Need student       | Henrik Bengtsson, TBD                        | NA                  |
+| [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson                 | NA                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
-has yet contacted mentors should be listed as 'needs students'.
+has yet contacted mentors should be listed as 'need student'.
 Project ideas where one or more potential students are communicating
 with mentors should have a status of 'potential students'. You can
 still communicate your interest to mentors to apply to projects with
