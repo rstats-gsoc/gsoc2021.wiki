@@ -17,7 +17,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Improvements to the poorman package]]         | Need student       | Nathan Eastwood, J. Shea                     | NA                  |
 | [[RcppSMC Development]]                         | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South | C++, Rcpp           |
 | [[Addressing bibtex rchck errors]]              | Need student       | James Balamuta, TBD                          | C                   |
-| [[marshal: Saving and Loading Objects]]         | Need student       | Henrik Bengtsson, TBD                        | NA                  |
+| [[marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]         | Need student       | Henrik Bengtsson, TBD                        | NA                  |
 | [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson                 | NA                  |
 
 Project ideas have a 'Status' column which describes the current
