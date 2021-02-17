@@ -32,6 +32,5 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 | May 17 - June 7 | Community bonding period                                                |
 | June 7 - Aug 23 | Student coding period                                                   |
 | July 16         | Phase 1 evals due                                                       |
-| Aug 23          | Students submit project alonga with final evaluation of their mentor(s) |
+| Aug 23          | Students submit project along with final evaluation of their mentor(s)  |
 | Aug 30          | Mentors submit final evaluations of students                            |
-
