@@ -2,8 +2,8 @@ Welcome to the R-GSOC wiki, which will be the central hub of
 information about the R Project participation in the Google Summer of
 Code (GSoC). Administrators are Toby Dylan Hocking
 <toby.hocking@r-project.org>, Brian Peterson
-<brian.peterson@r-project.org>, and Virgilio Gomez Rubio as a
-backup. Everyone who wants to participate in Google Summer of Code
+<brian.peterson@r-project.org>.
+Everyone who wants to participate in Google Summer of Code
 with R should
 - first please read the [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] so you know how GSOC works,
 - then join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to write your GSOC project idea in the text box "You can send additional information to the manager by filling in the text box below" -- we have a policy of rejecting applicants who leave it blank).
