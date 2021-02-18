@@ -37,6 +37,7 @@ Students, please contact mentors below after completing at least one of the test
 - [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/)
 - [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
 - [Jasen Mackie, Product Owner - Algorithmic Trading](https://www.linkedin.com/in/jasenmackie/)
+- [Erol Biceroglu, Senior Investment Policy Analyst](https://www.linkedin.com/in/erolbiceroglu/)
 
 ## Tests
 
