@@ -69,8 +69,7 @@ Speth. 2017. “Multi-Period Trading via Convex Optimization.” arXiv Preprint 
 Convex Optimization.” Journal of Statistical Software 94 (14): 1–34. https://doi.org/10.18637/jss.v094.i14.
 * Markowitz, Harry M., David Starer, Harvey Fram, and Sander Gerber. 2020. “Avoiding the Downside:
 A Practical Review of the Critical Line Algorithm for Meansemivariance Portfolio Optimization.” In
-Handbook of Applied Investment Research, 369–415. WORLD SCIENTIFIC. https://doi.org/10.1142/97
-89811222634_0017.
+Handbook of Applied Investment Research, 369–415. WORLD SCIENTIFIC. https://ideas.repec.org/h/wsi/wschap/9789811222634_0017.html.
 * Nystrup, Peter, Stephen Boyd, Erik Lindström, and Henrik Madsen. 2019. “Multi-Period Portfolio Selection
 with Drawdown Control.” Annals of Operations Research 282 (1): 245–71.
 * Perrin, Sarah, and Thierry Roncalli. 2020. “Machine Learning Optimization Algorithms & Portfolio
