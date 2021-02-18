@@ -2,7 +2,12 @@
 
 [`PortfolioAnalytics`](https://github.com/braverock/PortfolioAnalytics/) provides an R package for optimization of complex multi-objective portfolios. `PortfolioAnalytics` supports multiple solvers so that a user can specify how to attempt to construct an optimal portfolio.
 
-This project would look to add an a conical optimizer to `PortfolioAnalytics` to give user additional options for efficient convergence of their portfolio objectives.
+This project would look to add an a conical optimizer to `PortfolioAnalytics` to give the user additional options for efficient convergence of their portfolio objectives.
+
+The benefits of a conical optimizer in portfolio management include the following:
+* Allows efficient solutions for large (1000+ constituent) portfolios
+* Allows robust solutions to be considered alongside standard non-robust mean-variance solutions
+* Allows for multi-period optimization solutions encompassing a planning horizon that includes more than one-step-ahead rebalancing
 
 PortfolioAnalytics uses xts and R base plotting to construct many charts of the analytical output.
 
