@@ -66,7 +66,9 @@ functionality to nlsr or minpack.lm.
 
 ## Expected impact
 
-If successful, the changes will modernize an important tool in base R.
+If successful, the changes will modernize an important tool in base R. Furthermore,
+if well-organised programmer documentation can be provided, future 
+maintainers will have an easier job.
 
 ## Mentors
 
