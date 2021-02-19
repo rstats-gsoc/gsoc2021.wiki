@@ -17,7 +17,7 @@ Packages nlsr and minpack.lm both address the lack of Levenberg-Marquardt
 stabilization in nls(), which uses a plain Gauss-Newton solver to 
 carry out the internal iterations to solve the underlying nonlinear
 least squares problem. nlsr also offers analytic/symbolic derivatives
-which improve can improve the solution or allow it to be found. However,
+which can improve the solution or allow it to be found. However,
 users frequently do not discover these packages, or do not understand 
 some of the details. Merging some of the advantages of these packages
 into nls() would likely give users better quality output.
