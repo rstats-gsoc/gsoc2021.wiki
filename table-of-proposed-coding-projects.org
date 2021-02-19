@@ -19,6 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Addressing bibtex rchck errors]]              | Need student       | James Balamuta, TBD                          | C                   |
 | [[marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]         | Need student       | Henrik Bengtsson, TBD                        | NA                  |
 | [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson                 | NA                  |
+| [[mlr3fairness: Algorithmic fairness & debiasing in mlr3]]              | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer                          | NA             
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
