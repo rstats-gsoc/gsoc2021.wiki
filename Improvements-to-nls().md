@@ -46,6 +46,24 @@ the moment, nls() is not very well documented from this perspective.)
 Tests can and probably should be simple extensions of existing tests
 for nls() and/or nlsr and minpack.lm.
 
+### Other potential improvements
+
+nls() has the option of using 
+
+algorithm="plinear"
+
+but the proposing mentor has at least one example where the this choice gives
+a different model **for the same formula** as the default model. Clearly this could
+be problematic for users and should be corrected.
+
+The goal of plinear -- partially linear models -- should be addressed.
+
+Similarly, nls() can handle **indexed parameters**, that is, parameters that
+can be referenced by an integer so that a suite of related estimates can be
+stored in a table or array. This should be better documented, especially from 
+the point of program maintenance and improvement, with the goal to extend the
+functionality to nlsr or minpack.lm.
+
 ## Expected impact
 
 If successful, the changes will modernize an important tool in base R.
