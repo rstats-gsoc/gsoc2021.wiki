@@ -11,9 +11,9 @@ In R, the [fairness](https://cran.r-project.org/web/packages/fairness) package a
 ## Details of your coding project
 
 Implementing a new fairness package that is well integrated into the [mlr3 ecosystem](https://github.com/mlr-org/mlr3/wiki/Extension-Packages) has many advantages. mlr3 offers both the API to a plethora of ML algorithms and preprocessing operations (via [mlr3pipelines](https://cran.r-project.org/package=mlr3pipelines)).
-Hyperparameters of ML algorithms, pre-processing and post-processing steps can be tuned jointly via [mlr3tuning](https://cran.r-project.org/package=mlr3tuning).
+Hyperparameters of ML algorithms can be jointly tuned with hyperparameters of pre-processing and post-processing steps via [mlr3tuning](https://cran.r-project.org/package=mlr3tuning).
 Additionally, the concept of fairness can automatically be translated to survival data (using [mlr3proba](https://cran.r-project.org/package=mlr3proba)). 
-In summary, the new package for fairness can build on the entire infrastructure. Ideally, the existing R packages get integrated into the proposed mlr3fairness package to combine the strengths of all existing packages. 
+In summary, the new package for fairness can build on and benefit from the entire infrastructure. Ideally, the already existing R packages get integrated into the proposed mlr3fairness package to combine the strengths of all existing packages. 
 Additionally, implementing partial debiasing as proposed in a recent [paper](https://arxiv.org/abs/2011.02407) would become straight-forward due to the connection to mlr3's tuning facilities.
 
 ### Milestones
