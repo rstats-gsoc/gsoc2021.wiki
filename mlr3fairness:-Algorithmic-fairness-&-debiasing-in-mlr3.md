@@ -56,13 +56,11 @@ Good knowledge of machine learning, R package development and R in general. This
 
 ## Tests
 
-
-
-Easy: Create a well-documented computational notebook that shows that you are comfortable working with mlr3 and mlr3pipelines on a real-world dataset (Adult, COMPAS or similar). Communicate your approach and findings.
+**Easy**: Create a well-documented computational notebook that shows that you are comfortable working with mlr3 and mlr3pipelines on a real-world dataset (Adult, COMPAS or similar). Communicate your approach and findings.
  
-Medium: Extend the notebook by tuning your model and investigate fairness aspects such as sub-group accuracy or others for your best model. Communicate your approach and findings.
+**Medium**: Extend the notebook by tuning your model and investigate fairness aspects such as sub-group accuracy or others for your best model. Communicate your approach and findings.
 
-Hard: Show us that you are comfortable working on a large project. Select an issue in [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines/issues), communicate there that you would like to solve the issue and create a PR (after getting a response indicating that this is a sensible issue for you to tackle).
+**Hard**: Show us that you are comfortable working on a large project. Select an issue in [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines/issues), communicate there that you would like to solve the issue and create a PR (after getting a response indicating that this is a sensible issue for you to tackle).
 
 Irrespective of the challenge, show that us that you are comfortable with git by uploading the notebook to a git repository or gist.
 
