@@ -20,7 +20,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]         | Need student       | Henrik Bengtsson, TBD                        | NA                  |
 | [[matrixStats: Consistent Support for Name Attributes]]         | Need student       | Jakob Peder Pettersen, Henrik Bengtsson                        | C                  |
 | [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson                 | NA                  |
-| [[Expected Returns in R]] | Need student | J Shea, B Peterson, J Mackey, S Karla, H Ristov | NA |
+| [[Expected Returns in R]] | Need student | J Shea, B Peterson, J Mackey, S Karla, H Ristov, P Carl | NA |
 | [[mlr3fairness: Algorithmic fairness & debiasing in mlr3]]              | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer                          | NA             
 
 Project ideas have a 'Status' column which describes the current
