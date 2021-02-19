@@ -52,6 +52,7 @@ ii) Quantitative Analysis of active portfolio management
 ### Approaches to Dynamic asset weighting
 
 **Value-oriented equity selection**, chapter 12
+
 **Commodity Momentum and trend following**, Chapter 14 
 
   
