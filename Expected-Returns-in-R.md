@@ -49,11 +49,11 @@ ii) Quantitative Analysis of active portfolio management
 
 ## Areas of Interest
 
-We'll focus on these specific subsections to explore:
+### Approaches to Dynamic asset weighting
 
-- Approaches to Dynamic asset weighting
-  * Value-oriented equity selection
-  * Commodity Momentum and Trend following
+**Value-oriented equity selection**, chapter 12
+**Commodity Momentum and trend following**, Chapter 14 
+
   
 ### Data
 
@@ -67,12 +67,6 @@ best quality recent data and best available older data series. Most exhibits
 display total returns denominated in U.S. dollars; but some exhibits show real 
 (inflation-adjusted) returns or excess returns over cash or over 
 maturity/duration-matched Treasuries.
-
-### Approaches to Dynamic asset weighting
-
-**Value-oriented equity selection**, chapter 12.
-
-**Commodity Momentum and trend following**, Chapter 14.
 
 
 ### We envision the following steps for this project:
