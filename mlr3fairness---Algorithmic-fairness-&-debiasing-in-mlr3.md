@@ -1,16 +1,20 @@
 ## Background
 
-[mlr3](https://cran.r-project.org/web/packages/mlr3/) is a powerful package for general-purpose machine learning in R. With the expansion of mlr3's capabilities and an increasing number of users, it becomes apparent that mlr3 is currently lacking support for investigating as well as for correcting differences in predictions in subpopulations of the data. The demand here is to offer capabilities to investigate & visualize differences in algorithm performances between subgroups, as well as bias mitigation strategies. 
+[mlr3](https://cran.r-project.org/package=mlr3) is a powerful package for general-purpose machine learning (ML) in R. With the expansion of mlr3's capabilities and an increasing number of users, it becomes apparent that mlr3 is currently lacking support for [fairness in ML](https://www.wikiwand.com/en/Fairness_(machine_learning)), e.g. investigating and correcting for differences in predictions in subpopulations of the data. The demand here is to offer capabilities to analyze & visualize differences in algorithm performances between subgroups, as well as bias mitigation strategies. 
 
 ## Related work
 
-The Julia package [Fairness.jl](https://github.com/ashryaagr/Fairness.jl) and the Python package [AI Fairness 360](https://github.com/Trusted-AI/AIF360) already allow assessing fairness and debiasing as envisioned. Further notable mentions are Google's [What If Tool](https://github.com/PAIR-code/what-if-tool) and the [Aequitas Bias Auditing Toolkit](https://github.com/dssg/aequitas), which also yield similar capabilities. 
+The Julia package [Fairness.jl](https://github.com/ashryaagr/Fairness.jl) and the Python package [AI Fairness 360](https://github.com/Trusted-AI/AIF360) already allow assessing fairness and debiasing as envisioned. Further notable mentions are Google's [What If Tool](https://github.com/PAIR-code/what-if-tool) and the [Aequitas Bias Auditing Toolkit](https://github.com/dssg/aequitas), which also offer similar capabilities. 
 
-In R, the [fairness](https://cran.r-project.org/web/packages/fairness) package allows for auditing and debiasing of algorithms, while the AI Fairness 360 toolkit also offers an R connector (package [aif360](https://cran.r-project.org/web/packages/aif360)) to the Python implementation. The [fairmodels](https://cran.r-project.org/web/packages/fairmodels/index.html) package offers an excellent starting point, allowing for the computation of metrics and bias auditing. One disadvantage of these approaches is that they do not offer a common API for different machine learning algorithms. Furthermore, in real-world applications, tuning the trade-off between accuracy and fairness is mandatory, especially when considering different pre- and post-processing steps.
+In R, the [fairness](https://cran.r-project.org/web/packages/fairness) package allows for auditing and debiasing of algorithms, while the [aif360](https://cran.r-project.org/package=aif360) package offers an R connector to the Python implementation of the AI Fairness 360 toolkit. The [fairmodels](https://cran.r-project.org/package=fairmodels) package offers an excellent starting point, allowing for the computation of metrics and bias auditing. One disadvantage of these packages is that they do not provide a common API for different ML algorithms. Furthermore, it is not possible to tune the trade-off between accuracy and fairness which is mandatory in real-world applications. 
 
 ## Details of your coding project
 
-Implementing a new fairness package that is integrated into the mlr3 ecosystem of packages has many advantages. First, mlr3 offers both the API to a plethora of machine learning algorithms and preprocessing operations (via [mlr3pipelines](https://cran.r-project.org/web/packages/mlr3pipelines)), and also comes with sophisticated tuning facilities via package [mlr3tuning](https://cran.r-project.org/web/packages/mlr3tuning/). The concept of fairness could also easily be applied to survival data (via [mlr3proba](https://cran.r-project.org/web/packages/mlr3proba/)). The new package mlr3fairness could build upon these. Optimally, the existing R packages can be integrated into the proposed mlr3fairness package, which would combine the strengths of all existing approaches. Additionally, implementing partial debiasing as proposed in a recent [paper](https://arxiv.org/abs/2011.02407) would become straight-forward due to the connection to the mlr3tuning package.
+Implementing a new fairness package that is well integrated into the [mlr3 ecosystem](https://github.com/mlr-org/mlr3/wiki/Extension-Packages) has many advantages. mlr3 offers both the API to a plethora of ML algorithms and preprocessing operations (via [mlr3pipelines](https://cran.r-project.org/package=mlr3pipelines)).
+Hyperparameters of ML algorithms, pre-processing and post-processing steps can be tuned jointly via [mlr3tuning](https://cran.r-project.org/package=mlr3tuning).
+Additionally, the concept of fairness can automatically be translated to survival data (using [mlr3proba](https://cran.r-project.org/package=mlr3proba)). 
+In summary, the new package for fairness can build on the entire infrastructure. Ideally, the existing R packages get integrated into the proposed mlr3fairness package to combine the strengths of all existing packages. 
+Additionally, implementing partial debiasing as proposed in a recent [paper](https://arxiv.org/abs/2011.02407) would become straight-forward due to the connection to mlr3's tuning facilities.
 
 ### Milestones
 
@@ -18,9 +22,9 @@ Implementing a new fairness package that is integrated into the mlr3 ecosystem o
 - Implement popular fairness metrics, e.g. by connecting to the fairness package.
 - Define a clean API for fairness auditing in mlr3.
 - Implement visualizations for auditing.
-- Implement debiasing strategies pre- and postprocessing PipeOperators in the style of the mlr3pipelines package (e.g. Equalized Odds, 
-  Reweighing, ...)
-- Create an introduction vignette for debiasing algorithms using the new package.
+- Implement debiasing strategies as pre- and postprocessing PipeOperators in the style of the mlr3pipelines package (e.g. equalized odds, 
+  reweighing, ...)
+- Create an introduction vignette for debiasing algorithms to showcase the new package.
 
 
 ## Expected impact
@@ -30,23 +34,20 @@ The project enables bias auditing for ML models, while at the same time offering
 ## Mentors
 
 Mentors:
-- Prof. Dr. Bernd Bischl
-  Head of statistical learning and data science group @LMU Munich, founder of [mlr]((https://cran.r-project.org/web/packages/mlr), 
-  Mentor for GSOC projects since 2015
-  bernd_bischl@gmx.net
-  https://github.com/berndbischl
-- EVALUATING MENTOR: Dr. Michel Lang
-  Core developer of [mlr3](https://cran.r-project.org/web/packages/mlr3/)
-  michellang@gmail.com
-  https://github.com/mllg
-  Florian Pfisterer
-  Core Developer of [mlr3pipelines](https://cran.r-project.org/web/packages/mlr3pipelines/)
-  pfistererf@gmail.com
-- https://github.com/pfistfl
-  Assoc. Prof. Dr. Sebastian Vollmer
-  Mentored the Fairness.jl project during Julia Summer of Code 2020
-  svollmer@turing.ac.uk
-  https://github.com/vollmersj/
+- EVALUATING MENTOR: Dr. Michel Lang ([@mllg](https://github.com/mllg))<br/>
+    Core developer of [mlr3](https://cran.r-project.org/web/packages/mlr3/)<br/>
+    Mentored several GSOC projects since 2015<br/>
+    michellang@gmail.com<br/>
+- Prof. Dr. Bernd Bischl ([@berndbischl](https://github.com/berndbischl))<br/>
+    Head of statistical learning and data science group @LMU Munich, founder of [mlr](https://cran.r-project.org/web/packages/mlr)<br/>
+    Mentored several GSOC projects since 2015<br/>
+    bernd_bischl@gmx.net
+-   Florian Pfisterer ([@pfistl](https://github.com/pfistl))<br/>
+    Core Developer of [mlr3pipelines](https://cran.r-project.org/package=mlr3pipelines)<br/>
+    pfistererf@gmail.com
+-   Assoc. Prof. Dr. Sebastian Vollmer ([@vollmersj](https://github.com/vollmers))<br/>
+    Mentored the Fairness.jl project during Julia Summer of Code 2020<br/>
+    svollmer@turing.ac.uk
 
 Students, please contact mentors below after completing at least one
 of the tests below.
