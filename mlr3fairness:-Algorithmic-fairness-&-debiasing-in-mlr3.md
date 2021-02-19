@@ -23,7 +23,7 @@ Additionally, implementing partial debiasing as proposed in a recent [paper](htt
 - Define a clean API for fairness auditing in mlr3.
 - Implement visualizations for auditing.
 - Implement debiasing strategies as pre- and postprocessing PipeOperators in the style of the mlr3pipelines package (e.g. equalized odds, 
-  reweighing, ...)
+  reweighing, ...).
 - Create an introduction vignette for debiasing algorithms to showcase the new package.
 
 
@@ -35,7 +35,7 @@ The project enables bias auditing for ML models, while at the same time offering
 
 Mentors:
 - EVALUATING MENTOR: Dr. Michel Lang ([@mllg](https://github.com/mllg))<br/>
-    Core developer of [mlr3](https://cran.r-project.org/web/packages/mlr3/)<br/>
+    Main developer of [mlr3](https://cran.r-project.org/web/packages/mlr3/)<br/>
     Mentored several GSOC projects since 2015<br/>
     michellang@gmail.com<br/>
 - Prof. Dr. Bernd Bischl ([@berndbischl](https://github.com/berndbischl))<br/>
@@ -49,27 +49,26 @@ Mentors:
     Mentored the Fairness.jl project during Julia Summer of Code 2020<br/>
     svollmer@turing.ac.uk
 
-Students, please contact mentors below after completing at least one
-of the tests below.
+If you are interested in conducting this project, please see <https://github.com/rstats-gsoc/gsoc2021/wiki> for how to proceed.  If anything is unclear about this project, drop us a message.
 
 ## Required Skillset
 Good knowledge of machine learning, R package development and R in general. This is NOT a simple project. The student needs to feel comfortable with larger software projects, designing software and OO design. If you feel unsure here, or are more of an R beginner, please do not apply.
 
 ## Tests
 
-Irrespective of the challenge, show that us that you are comfortable with **git** by uploading the notebook to a git repository/gist.
+
 
 Easy: Create a well-documented computational notebook that shows that you are comfortable working with mlr3 and mlr3pipelines on a real-world dataset (Adult, COMPAS or similar). Communicate your approach and findings.
  
-Medium: Create a well-documented computational notebook that shows that you are comfortable working with mlr3 and mlr3pipelines  on a real-world dataset (Adult, COMPAS or similar). Tune your model and afterwards investigate fairness aspects such as sub-group accuracy or others for your best model. Communicate your approach and findings.
+Medium: Extend the notebook by tuning your model and investigate fairness aspects such as sub-group accuracy or others for your best model. Communicate your approach and findings.
 
-Hard: Show us, that you are comfortable working on a large project. Select an issue in[mlr3pipelines]
-(https://github.com/mlr-org/mlr3pipelines/issues), communicate there that you would like to solve the issue and create a PR (after getting a response indicating that this is a sensible issue for you to tackle).
+Hard: Show us that you are comfortable working on a large project. Select an issue in [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines/issues), communicate there that you would like to solve the issue and create a PR (after getting a response indicating that this is a sensible issue for you to tackle).
 
+Irrespective of the challenge, show that us that you are comfortable with git by uploading the notebook to a git repository or gist.
 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 
-**Note:** mlr3 is always interested in additional projects that fit mlr3's scope. If you are an expert or have at least advanced knowledge in some field (e.g. time-series, functional data, anomaly detection, NLP, ...) please shoot us a message.
+**Note:** mlr3 is always interested in additional projects that fit mlr3's scope. If you are an expert or have at least advanced knowledge in some field (e.g. time series, functional data, anomaly detection, NLP, ...) please shoot us a message.
