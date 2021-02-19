@@ -1,9 +1,7 @@
 # Background
 
-As witnessed by recent events, the lack of portfolio diversification and risk control can severely impact the financial goals and long term plans for individual investment accounts, 
-retirement accounts, University Endowment funds, and Municipal Pension funds alike. 
-And as recent examples of speculative booms and busts have revealed (GameStop), 
-investors sometime exhibit a lack of diversification among their securities holdings, and investments are not as safe as they initially seem.
+As witnessed by recent events, the lack of portfolio diversification and risk control can severely impact the financial goals and long term plans for individual investment accounts, retirement accounts, University Endowment funds, and Municipal Pension funds alike. 
+And as recent examples of speculative booms and busts have revealed (GameStop), investors sometime exhibit a lack of diversification among their securities holdings, and investments are not as safe as they initially seem.
 
 In this project, you shall explore and implement several investment strategies in `R`, as inspired by one of the most interesting investment references on the topic 
 [Expected Returns: _An Investors Guide to Harvesting Market Rewards_](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727) by 
