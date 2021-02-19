@@ -49,17 +49,11 @@ ii) Quantitative Analysis of active portfolio management
 
 ## Areas of Interest
 
-We'll focus on one or two broad sections with specific subsections to explore
+We'll focus on these specific subsections to explore:
 
 - Approaches to Dynamic asset weighting
   * Value-oriented equity selection
-  * Currency Carry
   * Commodity Momentum and Trend following
-  
-- Return Factors and their risk premia  
-  * Inflation factor and inflation premium
-  * Liquidity factor and liquidity premium
-  * Tail risks (volatility, correlation, skewness)
   
 ### Data
 
