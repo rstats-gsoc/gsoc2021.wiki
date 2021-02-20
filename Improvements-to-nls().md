@@ -82,6 +82,9 @@ MENTORS:
         Hans W. Borchers, hwborchers@mail.com. I have been a mentor and
         co-mentor for several R-GSoC projects during the last years.
 
+        Heather Turner, ht@heatherturner.net. I am the lead developer of 
+        several statistical modelling packages, notably the gnm package 
+        for generalized nonlinear models. 
 ## Tests 
 
 Some data for the tests.
