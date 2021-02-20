@@ -12,7 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Port melt to python datatable]]               | Need student       | P Stetsenko, TD Hocking                      | python, C           |
 | [[Binary segmentation]]                         | Need student       | TD Hocking, R Killick                        | C, C++              |
 | [[directlabels improvements]]                   | Need student       | TD Hocking, Ben Bolker                       | NA                  |
-| [[Improvements to nls()]]                       | Need student       | J C Nash, Hans W Borchers                    | Possibly C, Fortran |
+| [[Improvements to nls()]]                       | Need student       | J C Nash, Hans W Borchers, Heather Turner    | Possibly C, Fortran |
 | [[R Community Explorer]]                        | Need student       | Ben Ubah, Rick Pack                          | Javascript          |
 | [[Improvements to the poorman package]]         | Need student       | Nathan Eastwood, J. Shea                     | NA                  |
 | [[RcppSMC Development]]                         | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South | C++, Rcpp           |
