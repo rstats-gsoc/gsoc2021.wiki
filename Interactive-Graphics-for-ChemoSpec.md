@@ -1,4 +1,4 @@
-## Interactive Graphics for `ChemoSpec`
+## Interactive Graphics for ChemoSpec
 
 `ChemoSpec` is an `R` package for analyzing spectroscopic data using exploratory data analysis, a branch of chemometrics.  Spectroscopic data arises mostly in chemical but also physical contexts.  Chemometrics is the application of statistical methods to analyze chemical data.  *For this project you don't really need to know anything about spectroscopy or chemometrics.* You can learn more about `ChemoSpec` [here](https://bryanhanson.github.io/ChemoSpec/).
 
