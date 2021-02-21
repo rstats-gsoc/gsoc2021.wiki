@@ -24,6 +24,8 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Add Conical Optimizer to PortfolioAnalytics]] | Potential Students | D Martin, P Carl, B Peterson                 | NA                  |
 | [[Expected Returns: FactorAnalytics]] | Need student | J Shea, B Peterson, J Mackey, E Biceroglu, S Karla, H Ristov, P Carl | NA |
 | [[mlr3fairness: Algorithmic fairness & debiasing in mlr3]]              | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer                          | NA             
+| [[Interactive Graphics for ChemoSpec]]  | Need student | Bryan Hanson, Erick Oduniyi | NA             
+
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
