@@ -45,9 +45,7 @@ Students engaged in this project will obtain a deeper understanding of:
 i) Data Science applications in finance  
 ii) Quantitative Analysis of active portfolio management  
 
-## Areas of Interest
-  
-### Approaches to Dynamic asset weighting
+## Approaches to Dynamic asset weighting
 
 Fama, E. F.; French, K. R. (1993). _Common risk factors in the returns on stocks and bonds_
 
@@ -74,7 +72,7 @@ _Commodities for the Long Run_
 
 
 
-### We envision the following steps for this project:
+### Steps for this project:
 
 * Skim the text above
 * Get familiar with the [ExpectedReturns project](https://github.com/JustinMShea/ExpectedReturns/tree/master/vignettes).
