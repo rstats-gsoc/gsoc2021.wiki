@@ -29,8 +29,7 @@ functions of your own to streamline workflows and implement solutions. While
 these packages are excellent and widely used, there are gaps in the workflows
 involved in constructing portfolio management strategies we'd like to fill.
 
-# Details of the `Expected Returns: FactorAnalyticss` project & Impact
-
+# Details of the `Expected Returns: FactorAnalytics` project
 
 Mentors will guide your understanding of the topic, support your use of best 
 practices in software development for quantitative finance using `R`, and 
