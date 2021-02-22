@@ -46,26 +46,32 @@ i) Data Science applications in finance
 ii) Quantitative Analysis of active portfolio management  
 
 ## Areas of Interest
-
+  
 ### Approaches to Dynamic asset weighting
 
-**Value-oriented equity selection**, chapter 12
+Fama, E. F.; French, K. R. (1993). _Common risk factors in the returns on stocks and bonds_
 
-**Commodity Momentum and trend following**, Chapter 14 
+Hou, Kewei and Mo, Haitao and Xue, Chen and Zhang, Lu (2016). _Which Factors?_
 
-  
-### Data
 
-Most underlying data series are extracted from Bloomberg, including MSCI Barra’s
-equity indices, Barclays Capital and other banks’ bond indices, and S&P GSCI
-commodity futures indices. 
-Other key sources include [Kenneth French’s](http://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), [Robert Shiller’s](http://www.econ.yale.edu/�shiller/data.htm), and [AQR's websites](https://www.aqr.com/Insights/Datasets).
+**Value-oriented equity selection**, chapter 12.
 
-To create long data histories for major asset classes, the author concatenated 
-best quality recent data and best available older data series. Most exhibits 
-display total returns denominated in U.S. dollars; but some exhibits show real 
-(inflation-adjusted) returns or excess returns over cash or over 
-maturity/duration-matched Treasuries.
+Asness, Clifford and Frazzini, Andrea (2012). _The devil in HML's details_
+
+Asness, Clifford S. and Moskowitz, Tobias J. and Pedersen, Lasse Heje (2013). _Value and momentum everywhere_
+
+
+**Commodity Momentum and trend following**, Chapter 14.
+
+Moskowitz, Tobias J and Ooi, Yao Hua and Pedersen, Lasse Heje (2012). _Time Series Momentum_
+
+Balts, Kosowski (2012). _Demystifying Time-Series Momentum Strategies: Volatility Estimators, Trading Rules and Pairwise Correlations_
+
+Balts, Kosowski (2013). _Momentum Strategies in Futures Marketsand Trend-Following Funds_
+
+Ari Levine, Yao Hua Ooi, Matthew P. Richardson, Caroline Sasseville (2016).
+_Commodities for the Long Run_
+
 
 
 ### We envision the following steps for this project:
