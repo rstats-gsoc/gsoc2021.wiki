@@ -134,6 +134,7 @@ Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE. (Email your test results to 
 mentors)
 
+- Thummanoon Kunanuntakij, [Github](https://github.com/gentlerainsky), [Test Results](https://github.com/gentlerainsky/GSOC-2021-R-Expected-Returns-FactorAnalytics)
 
 ## References
 
