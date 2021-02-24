@@ -32,4 +32,4 @@ Students, please post links your test solutions here. Be sure to e-mail both men
 
 | S No.  | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
 | ------ | ------------ | -------------- | ----------------- |
-| 1      |              |                |                   |
+| 1      | Tejasvi Gupta | [[https://github.com/Tejasvigupta][GitHub Profile]] | [[https://github.com/Tejasvigupta/ChemoSpec-Tests][Test Results]]                   |
