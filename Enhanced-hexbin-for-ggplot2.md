@@ -16,7 +16,8 @@ That {ggplot2} function does not appear to make use of Dan Carr's hexbin algorit
 
 The currently best capability for hexbin plots is in the package {hexbin} on CRAN.  It is pretty good, but does not support standard style additions such as legends with flexible placement, line and point overlays, among others, such as in the attached plots.
 
-*Can we attach plots here?*
+![](https://github.com/peterccarl/gsoc-images/blob/main/beta%2086%2003.png)
+![](https://github.com/peterccarl/gsoc-images/blob/main/size%2086%2003.png)
 
 
 ## Details of your coding project
