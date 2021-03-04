@@ -1,4 +1,4 @@
-## Background {-}
+## Background
 
 [`PortfolioAnalytics`](https://github.com/braverock/PortfolioAnalytics/) provides an R package for optimization of complex multi-objective portfolios. `PortfolioAnalytics` supports multiple solvers so that a user can specify how to attempt to construct an optimal portfolio.
 
@@ -12,7 +12,7 @@ The benefits of a conical optimizer in portfolio management include the followin
 PortfolioAnalytics uses xts and R base plotting to construct many charts of the analytical output.
 
 
-## Related Work {-}
+## Related Work
 
 `PortfolioAnalytics` is considered a 'core' project for financial analysis in R. This project seeks to extend the functionality and make it more useful to more people and for more solver targets (portfolio objectives).  That said, several well-known packages may cover similar functionality and could be used as dependencies or referenced in the development of this package:
 
@@ -20,7 +20,7 @@ PortfolioAnalytics uses xts and R base plotting to construct many charts of the 
 2. Another R package, `PerformanceAnalytics`, provides an extensive set of functions for evaluating performance and risk characteristics of funds, assets, or portfolios.
 3. `fPortfolio` provides a traditional optimization framework and excellent graphics.  It supports an [asset allocation workflow](https://miltonfmr.com/the-complete-guide-to-portfolio-optimization-in-r-part1/) well, however the original author - a significant contributor to the R and finance community - passed away and new functionality seems unlikely. 
 
-## Details {-}
+## Details
 
 Add the conical optimizer from the package [`cvxr`](https://cran.r-project.org/web/packages/CVXR/index.html) ((see Fu, Narasimhan, and Boyd (2020)) in a way that is implemented consistently with other optimizers in PortfolioAnalytics.
 
