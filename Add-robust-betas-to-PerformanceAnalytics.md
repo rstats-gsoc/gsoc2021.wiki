@@ -72,6 +72,7 @@ Students, please post a link to your test results here.
 * Maronna, Ricardo A., R. Douglas Martin, Victor J. Yohai, and Matías Salibián-Barrera, eds. “Robust Statistics.” Wiley Series in Probability and Statistics (November 19, 2018). doi:10.1002/9781119214656.
 * Bailer, Heiko M., Tatiana A. Maravina, and R. Douglas Martin. “Robust Betas In Asset Management.” Oxford Handbooks Online (December 15, 2011). doi:10.1093/oxfordhb/9780199553433.013.0011.
 * http://past.rinfinance.com/agenda/2012/workshop/DougMartin.pdf
+* http://past.rinfinance.com/agenda/2014/talk/DouglasMartin.pptx
 * https://cran.r-project.org/web/packages/RobStatTM/index.html
 
 
