@@ -34,7 +34,8 @@ Students should propose a realistic project plan. Quality is more important than
 
 ## Expected impact
 
-The proposed project will make it possible for academics and practitioners to easily compute classical and robust betas using stock and market returns data sets.  Outlier rejection can give misleading optimism (or pessimism) about risk.  Adding these methods to a widely-used R package with supporting visualizations, vignettes and other documentation should help practitioners adopt the methods where they may be most useful.
+The proposed project will make it possible for academics and practitioners to easily compute classical and robust betas using stock and market returns data sets.  Comparison of the differences between least squares and robust estimates has the considerable virtue of
+revealing whether or not the least squares estimate is influenced by outliers, which the portfolio or risk manager will otherwise not be aware of.  Adding these methods to a widely-used R package with supporting visualizations, vignettes and other documentation should help practitioners adopt the methods where they may be most useful.
 
 ## Mentors
 
