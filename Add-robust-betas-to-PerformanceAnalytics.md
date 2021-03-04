@@ -1,5 +1,3 @@
-Add robust beta methods to {PerformanceAnalytics}
-
 ## Background
 
 Robust statistics are useful in finance, since all classical estimates are vulnerable to extreme distortion by outliers.  Because financial data has outliers to various degrees, practitioners need robust estimates that:
