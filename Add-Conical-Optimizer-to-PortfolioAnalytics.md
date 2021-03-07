@@ -4,10 +4,13 @@
 
 This project would look to add an a conical optimizer to `PortfolioAnalytics` to give the user additional options for efficient convergence of their portfolio objectives.
 
-The benefits of a conical optimizer in portfolio management include the following:
-* Allows efficient solutions for large (1000+ constituent) portfolios
-* Allows robust solutions to be considered alongside standard non-robust mean-variance solutions
-* Allows for multi-period optimization solutions encompassing a planning horizon that includes more than one-step-ahead rebalancing
+The benefits of a conical optimizer in portfolio management and the motivation to use CVXR as the object-oriented modeling language include the following:
+* CVXR supports a common modeling paradigm for a very wide range of optimizers, including two conic solvers (ECOS and SCS)
+  * A conic solver provides a way to construct portfolios that minimize expected quadratic shortfall (EQS), called SMCR second order special case of higher order coherent risk measures in Krokhmal (2007)
+* It allows efficient solutions for large (1000+ constituent) portfolios
+* It allows for solving portfolio optimization problems with quadratic constraints
+* It allows robust solutions (Ceria et al.) to be considered alongside standard non-robust mean-variance solutions
+* It allows for multi-period optimization solutions encompassing a planning horizon that includes more than one-step-ahead rebalancing
 
 PortfolioAnalytics uses xts and R base plotting to construct many charts of the analytical output.
 
@@ -16,7 +19,7 @@ PortfolioAnalytics uses xts and R base plotting to construct many charts of the 
 
 `PortfolioAnalytics` is considered a 'core' project for financial analysis in R. This project seeks to extend the functionality and make it more useful to more people and for more solver targets (portfolio objectives).  That said, several well-known packages may cover similar functionality and could be used as dependencies or referenced in the development of this package:
 
-1. The R package `FactorAnalytics`  contains fitting and analysis methods for the three main types of factor models used in conjunction with portfolio construction, optimization and risk management, namely fundamental factor models, time series factor models and statistical factor models. 
+1. The R package `FactorAnalytics`  contains fitting and analysis methods for the three main types of factor models used in conjunction with portfolio construction, optimization and risk management, namely fundamental factor models, time series factor models and statistical factor models.  It also provides the covariance matrix for use by PerformanceAnalytics mean-variance optimization.
 2. Another R package, `PerformanceAnalytics`, provides an extensive set of functions for evaluating performance and risk characteristics of funds, assets, or portfolios.
 3. `fPortfolio` provides a traditional optimization framework and excellent graphics.  It supports an [asset allocation workflow](https://miltonfmr.com/the-complete-guide-to-portfolio-optimization-in-r-part1/) well, however the original author - a significant contributor to the R and finance community - passed away and new functionality seems unlikely. 
 
