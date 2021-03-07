@@ -86,3 +86,4 @@ Allocation.” Machine Learning for Asset Management: New Developments and Finan
 261–328.
 * Ceria, Sebastián & Stubbs, Robert. (2006). Incorporating estimation errors into portfolio selection: Robust portfolio construction. Journal of Asset Management. 7. 10.1057/palgrave.jam.2240207. 
 * PAVLO A. Krokhmal (2007) Higher moment coherent risk measures, Quantitative Finance, 7:4, 373-387, DOI: 10.1080/14697680701458307 
+* Sivaramakrishnan, Kartik & Jeet, Vishv & Vandenbussche, Dieter. (2015). Multi-period portfolio optimization with alpha decay. 
