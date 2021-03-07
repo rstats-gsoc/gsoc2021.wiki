@@ -9,7 +9,7 @@ The benefits of a conical optimizer in portfolio management and the motivation t
   * A conic solver provides a way to construct portfolios that minimize expected quadratic shortfall (EQS), called SMCR second order special case of higher order coherent risk measures in Krokhmal (2007)
 * It allows efficient solutions for large (1000+ constituent) portfolios
 * It allows for solving portfolio optimization problems with quadratic constraints
-* It allows robust solutions (Ceria et al.) to be considered alongside standard non-robust mean-variance solutions
+* It allows robust solutions (Ceria et al. 2006) to be considered alongside standard non-robust mean-variance solutions
 * It allows for multi-period optimization solutions encompassing a planning horizon that includes more than one-step-ahead rebalancing
 
 PortfolioAnalytics uses xts and R base plotting to construct many charts of the analytical output.
@@ -84,3 +84,5 @@ with Drawdown Control.” Annals of Operations Research 282 (1): 245–71.
 * Perrin, Sarah, and Thierry Roncalli. 2020. “Machine Learning Optimization Algorithms & Portfolio
 Allocation.” Machine Learning for Asset Management: New Developments and Financial Applications,
 261–328.
+* Ceria, Sebastián & Stubbs, Robert. (2006). Incorporating estimation errors into portfolio selection: Robust portfolio construction. Journal of Asset Management. 7. 10.1057/palgrave.jam.2240207. 
+* PAVLO A. Krokhmal (2007) Higher moment coherent risk measures, Quantitative Finance, 7:4, 373-387, DOI: 10.1080/14697680701458307 
