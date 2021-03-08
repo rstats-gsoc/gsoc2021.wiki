@@ -43,6 +43,7 @@ In practice this could be specified via R code like:
     gfpop::Edge("normal",   "normal",   type="null", rule=1),
     gfpop::Edge("normal",   "normal",   type="std",  rule=1, penalty=5.5),
     gfpop::Edge("normal",   "normal",   type="null", rule=2),
+    gfpop::Edge("noChange", "noChange", type="null", rule=2),
     gfpop::Edge("normal",   "noChange", type="std",  rule=2),
     gfpop::Edge("normal",   "normal",   type="std",  rule=3),
     gfpop::Edge("noChange", "normal",   type="null", rule=3),
