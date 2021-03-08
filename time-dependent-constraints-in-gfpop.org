@@ -72,7 +72,7 @@ handle the case of infinite inputs.
 
 The goal for GSOC will be to implement at least
 1. up-down constrained model with label constraints (6 rule IDs).
-2. usual changepoint model with 0/1 label constraints (3 rule IDs).
+2. usual changepoint model with 0/1 label constraints (4 rule IDs, shown in R code above).
 
 ** Expected impact
 
