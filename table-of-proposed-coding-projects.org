@@ -28,6 +28,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[file:time-dependent-constraints-in-gfpop.org][Time-dependent constraints in gfpop]]                 | Need student       | TD Hocking, V Runge                                                  | C++                 |
 | [[Add robust betas to PerformanceAnalytics]] | Need student | P Carl, D Martin, B Peterson | NA |
 | [[hyperSpec]] | Potential student | C Beleites, B Hanson, V Gegzna | (possibly python) |
+| [[Agile app development via `bdtools`: assimilating the WLDM app]] | Need student | Tomer Gueta, Thiloshon Nagarajah, Guillaume Body, Sarah Valentin, Vijay Barve| NA |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
