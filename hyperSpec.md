@@ -48,7 +48,7 @@ This project should produce several *small* packages which provide two enhanceme
 
 ## Mentors
 
-Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/cbeleites/hyperSpec/issues/99) after completing at least one of the tests below. 
+Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/r-hyperspec/r-hyperspec.github.io/issues/9) after completing at least one of the tests below. 
 
 - [Claudia Beleites](https://github.com/cbeleites) (<claudia.beleites@chemometrix.gmbh>) - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times 
 - [Vilmantas Gegnza](https://github.com/GegznaV) (<gegznav@gmail.com>) - future maintainer of **hyperSpec**,  biophysicst, data analyst and spectroscopist.
@@ -69,15 +69,17 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 
 ### Hard
 
-- **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** has some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test and a brief explanation how to use this in the vignette and submit a pull request. 
+- **[hyperSpec](https://github.com/cbeleites/hyperSpec)** and the packages at [`r-hyperspec/`](https://github.com/r-hyperspec) have some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test and a brief explanation how to use this in the vignette (if that package has one) and submit a pull request. 
 
-- Fork **hyperSpec** from github, use **covr** to find some function that does not yet have unit tests and write a unit test for one of these functions. Both **hyperSpec** and **hyperSpec.tidyverse** have their unittests in the `.R` files after the respective function definition, using a custom function `test<-` to attach them to the function in question. 
+- Find some function that does not yet have unit tests. Fork the package from github and write a unit test for one of these functions.  
+The packages have their unittests in the `.R` files after the respective function definition, using a custom function `test<-()` to attach them to the function in question. 
 
-  Unit tests for file import functions count as very hard, see below - but for other functions the testing can be done without the need to set up `make` etc.
+  Unit tests for file import functions count as very hard, see below.
 
 ### Very hard
 
-1. Set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package. 
+1. Set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package.  
+  This requires close communication to us mentors.
 2. Write one (additional) unit test. 
 3. In addition, deprecate the function in **hyperSpec**
 
