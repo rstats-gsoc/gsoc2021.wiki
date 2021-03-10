@@ -7,8 +7,8 @@
 
 This project asks to implement the =melt()= function for dataset reshaping. Similar functions exist in most data manipulation libraries:
 - [[https://www.rdocumentation.org/packages/data.table/versions/1.13.0/topics/melt.data.table][melt() in R data.table]]
-- [[https://pandas.pydata.org/docs/reference/api/pandas.melt.html][melt() in pandas]]
 - [[https://tidyr.tidyverse.org/reference/pivot_wider.html][pivot_wider() in tidyr]]
+- [[https://pandas.pydata.org/docs/reference/api/pandas.melt.html][melt() in pandas]]
 - [[https://docs.microsoft.com/en-us/sql/t-sql/queries/from-using-pivot-and-unpivot?view=sql-server-ver15][UNPIVOT in Sql Server]]
 - [[https://docs.snowflake.com/en/sql-reference/constructs/unpivot.html][UNPIVOT in Snowflake]]
 - [[https://stats.idre.ucla.edu/stata/modules/reshaping-data-wide-to-long/][reshape long in Stata]]
@@ -18,6 +18,8 @@ This project asks to implement the =melt()= function for dataset reshaping. Simi
 The basic premise of the =melt()= function is that it takes a frame of size n×k and produces a new frame of size nk×2, where one column contains the column /names/ from the original dataset, and the other column contains all the values from the original dataset.
 
 This project requires knowledge of C++, since the majority of datatable code is written in C++.
+
+Completing this project would require the author to submit a Pull Request (or a series of Pull Requests) directly to the [[https://github.com/h2oai/datatable/pulls][datatable repository]].
 
 See also: 
 - the [[https://github.com/h2oai/datatable/issues/2499][GitHub issue]] and [[https://github.com/h2oai/datatable/discussions/2677][discussion]] of the proposed functionality;
@@ -36,13 +38,13 @@ Please get in touch after completing at least one of the tests below.
 - EVALUATING MENTOR: [[https://github.com/st-pasha][Pasha Stetsenko]] <stpasha@gmail.com>
 - Co-mentor: [[https://github.com/tdhock][Toby Dylan Hocking]] <toby.hocking@r-project.org> 
 
+
 ** Tests
 
-Do one or several --- doing more hard tests makes you more likely to
-be selected.
-- Easy: TODO
-- Medium: TODO
-- Hard: TODO
+Do one or several --- doing more hard tests makes you more likely to be selected.
+- Easy: Implement melting functionality and demonstrate that it works by adding the relevant unit tests;
+- Medium: Search for wide-to-long transformation tutorials for different platforms / packages (for example see the links above), and make sure your =melt()= function is just as capable. Demonstrate this by creating a creating a datatable tutorial (as part of the official [[https://datatable.readthedocs.io/en/latest/manual/index-manual.html][documentation]]) for using the function.
+
 
 ** Solutions of tests
 
