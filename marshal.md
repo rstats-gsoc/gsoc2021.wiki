@@ -271,6 +271,13 @@ Students, please send us results (links) of the below tests. You are not require
 5. Hard: _Begin to work on the project._
 
 
+## Solutions of tests
+
+Students, please post a link to your test results here.
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+  RESULTS.
+
+
 [CRAN]: https://cran.r-project.org/
 [future]: https://cran.r-project.org/package=future
 [Marshalling]: https://en.wikipedia.org/wiki/Marshalling_(computer_science)
