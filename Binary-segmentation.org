@@ -138,6 +138,7 @@ be selected.
 
 Students, please post a link to your test results here.
 
-| S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
-|---|---|---|---|
-| 1 | Avinal Kumar | [[https://github.com/avinal][avinal]] | [[https://github.com/avinal/rstats-test.git][avinal/rstats-test]] | 
+| STUDENT NAME/GITHUB | TEST RESULTS LINK  |
+|---------------------+--------------------|
+| [[https://github.com/avinal][Avinal Kumar]]        | [[https://github.com/avinal/rstats-test.git][avinal/rstats-test]] |
+| [[https://github.com/diego-urgell][Diego Urgell]]        | [[https://diego-urgell.github.io/binseg-tests/][web page]]           |
