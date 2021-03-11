@@ -67,11 +67,11 @@ Please email the results of your tests to the mentors and add a link to your pro
 
 Students, please post a link to your test results here.
 
-* *Student name*: 
-* *Email*: 
-* *University*: 
-* *Program*: 
-* *Solution to Test Exercises*:
+* **Student name**: 
+* **Email**: 
+* **University**: 
+* **Program**: 
+* **Solution to Test Exercises**:
 
 ## References
 
