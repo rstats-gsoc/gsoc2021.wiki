@@ -67,6 +67,12 @@ Please email the results of your tests to the mentors and add a link to your pro
 
 Students, please post a link to your test results here.
 
+* *Student name*: 
+* *Email*: 
+* *University*: 
+* *Program*: 
+* *Solution to Test Exercises*:
+
 ## References
 
 Carr, D B, Olsen, A R, and White, D. Hexagon mosaic maps for display of univariate and bivariate geographical data. United States: N. p., 1994. [Available here.](http://capblanc.org/attachments/Carr_etal_CAGIS_1992.pdf)
