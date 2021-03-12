@@ -84,7 +84,7 @@ time-dependent constraints will make it more useful.
 Please get in touch after completing at least one of the tests below.
 
 - EVALUATING MENTOR: [[https://github.com/vrunge/][Vincent Runge]] <vincent.runge@univ-evry.fr>
-- Co-mentor:  [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> 
+- Co-mentor:  [[https://github.com/gtromano][Gaetano Romano]] <g.romano@lancaster.ac.uk> 
 
 ** Tests
 
