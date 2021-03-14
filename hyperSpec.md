@@ -7,9 +7,9 @@ Package [**hyperSpec**](https://github.com/cbeleites/hyperSpec) provides "infras
  - functions that allow seamless or almost seamless use of **hyperSpec** objects with models as `pls::plsr()`, `MASS::lda()` etc.
  - arithmetic functions that allow typical preprocessing done with spectra such as intensity normalization.
 
-Over the years, some parts of **hyperSpec** have seen a steady growth, in particular the file import functions. Unfortunately, this has lead to **hyperSpec** having many dependencies as well as a large base of test data (i.e. spectra files in a wide variety of proprietary [often binary] file formats), making **hyperSpec** not as easy to maintain as it could and should be.
+Over the years, some parts of **hyperSpec** have seen steady growth, in particular the file import functions. Unfortunately, this has lead to **hyperSpec** having many dependencies as well as a large base of test data (i.e. spectra files in a wide variety of proprietary [often binary] file formats), making **hyperSpec** not as easy to maintain as it could and should be.
 
-Last year's GSoC started to move parts of **hyperSpec** into separate packages, which are found at [r-hyperSpec/](https://github.com/r-hyperspec) and set up continuous integration and testing as well as packagedown documentation. 
+Last year's GSoC started to move parts of **hyperSpec** into separate packages, which are found at [r-hyperSpec/](https://github.com/r-hyperspec) and set up continuous integration and testing as well as **pkgdown** documentation. 
 
 This year, we'd like to continue this process.
 
@@ -24,7 +24,7 @@ We'd like to better integrate some of the following packages with **hyperSpec**:
 
 - File import: [**readJDX**](https://CRAN.R-project.org/package=readJDX)(maintained by Bryan)
 
-There are a few packages that one may use instead of hyperSpec, but they are less extensive and instead specialized on particular applications or particular types of spectroscopy. Bryan maintains a long list of [FOSS packages for spectroscopy](https://bryanhanson.github.io/FOSS4Spectroscopy/).
+There are a few packages that one may use instead of **hyperSpec**, but they are less extensive and instead specialized on particular applications or particular types of spectroscopy. Bryan maintains a long list of [FOSS packages for spectroscopy](https://bryanhanson.github.io/FOSS4Spectroscopy/).
 
 ## Details of your coding project
 
@@ -43,15 +43,15 @@ As this is quite modular, different parts can also be combined and/or the projec
 
 This project should produce several *small* packages which provide two enhancements to the spectroscopy community:
 
-- Small packages are easier to install, use and maintain than one big **hyperSpec** with lots of dependencies: they "shield" hyperSpec from dependency changes.
+- Small packages are easier to install, use and maintain than one big **hyperSpec** with lots of dependencies: they "shield" **hyperSpec** from dependency changes.
 - Enhanced functionality for packages that "bridge" **hyperSpec** with other packages such as **baseline** or **EMSC**.
 
 ## Mentors
 
 Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/r-hyperspec/r-hyperspec.github.io/issues/9) after completing at least one of the tests below. 
 
-- [Claudia Beleites](https://github.com/cbeleites) (<claudia.beleites@chemometrix.gmbh>) - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times 
-- [Vilmantas Gegnza](https://github.com/GegznaV) (<gegznav@gmail.com>) - future maintainer of **hyperSpec**,  biophysicst, data analyst and spectroscopist.
+- [Claudia Beleites](https://github.com/cbeleites) (<claudia.beleites@chemometrix.gmbh>) - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times;
+- [Vilmantas Gegnza](https://github.com/GegznaV) (<gegznav@gmail.com>) - future maintainer of **hyperSpec**,  biophysicist, data analyst and spectroscopist as well as a lecturer in biostatistics and R at Life Sciences Center, Vilnius University;
 - [Bryan Hanson](https://github.com/bryanhanson), EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
 
 
@@ -61,28 +61,29 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 
 ### Easy
 
-- Install **hyperSpec**, **covr** and **lintr** from CRAN and **[hySpc.testthat](https://github.com/r-hyperspec/hySpc.testthat)** from github.  
+- Install R, RStudio and R pagkages packages **hyperSpec**, **covr**, **styler** and **lintr** from CRAN and **[hySpc.testthat](https://github.com/r-hyperspec/hySpc.testthat)** from GitHub.  
 
 ### Medium
 
-- Fork **hyperSpec** from github, use **lintr** to standardize code formatting, and submit a pull request with the improved code.
+- In **hyperSpec**'s [GitHub repository](https://github.com/cbeleites/hyperSpec/issues), there are 3 issues that ask to delete 3 files with unused functions. Fork **hyperSpec** from GitHub, solve these issues, create 3 separate **informative** Git commit messages ([follow these rules](https://chris.beams.io/posts/git-commit/#seven-rules)) for each deletion and create a pull request. Pull request (PR) must contain ["magical words" (such as `fix`)](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) that close GitHub issues when PR is accepted: make sure that the pull request is correctly linked to all 3 issues.
+
+- Fork **hyperSpec** from GitHub, use tools from package **lintr** to detect R code style errors (use "tidyverse" style) in at least one "R Script" (`.R`) file, fix the errors (standardize code formatting) and submit a pull request with the improved code.
 
 ### Hard
 
-- **[hyperSpec](https://github.com/cbeleites/hyperSpec)** and the packages at [`r-hyperspec/`](https://github.com/r-hyperspec) have some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test and a brief explanation how to use this in the vignette (if that package has one) and submit a pull request. 
+- **[hyperSpec](https://github.com/cbeleites/hyperSpec)** and the packages at [`r-hyperspec/`](https://github.com/r-hyperspec) organization have some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test, and a brief explanation of how to use this in the vignette (if that package has one) and submit a pull request. 
 
-- Find some function that does not yet have unit tests. Fork the package from github and write a unit test for one of these functions.  
-The packages have their unittests in the `.R` files after the respective function definition, using a custom function `test<-()` to attach them to the function in question. 
+- Find some function that does not yet have unit tests. Fork the package from GitHub and write a unit test for one of these functions.  
+The packages have their unit tests in the `.R` files after the respective function definition, using a custom function `test<-()` to attach them to the function in question. 
 
   Unit tests for file import functions count as very hard, see below.
 
 ### Very hard
 
-1. Set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package.  
-  This requires close communication to us mentors.
-2. Write one (additional) unit test. 
-3. In addition, deprecate the function in **hyperSpec**
-
+1. Write one (additional) unit test. 
+2. Deprecate the function in **hyperSpec** (there is an open GitHub issue on this)
+3. Set up a GitHub repo that contains a new R package. A [package skeleton](https://github.com/r-hyperspec/pkg-skeleton) could be used as a template. Copy file import code, test files, and if available also unit test code for one particular file format into the new package.  
+  This requires close communication with us, mentors.
 
 ## Solutions of tests
 
