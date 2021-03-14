@@ -80,10 +80,17 @@ The packages have their unit tests in the `.R` files after the respective functi
 
 ### Very hard
 
-1. Write one (additional) unit test. 
-2. Deprecate the function in **hyperSpec** (there is an open GitHub issue on this)
-3. Set up a GitHub repo that contains a new R package. A [package skeleton](https://github.com/r-hyperspec/pkg-skeleton) could be used as a template. Copy file import code, test files, and if available also unit test code for one particular file format into the new package.  
-  This requires close communication with us, mentors.
+This requires close communication with us, mentors.
+
+1. Choose a file import function from the development version of **hyperSpec** package that should be moved to a separate package.
+2. Set up a GitHub repo that contains a new R package. There is a so-called [package skeleton](https://github.com/r-hyperspec/pkg-skeleton) repository that could be used as a template. Copy file import code of the function you chose as well as its **roxygen2** documentation and unit tests.  
+3. Write one (additional) unit test. 
+4. Fix style the R code (use the tidyverse style rules).
+5. Update the documentation.
+6. Build, check and test the package to make sure it installs and works properly.
+7. Properly deprecate the function in **hyperSpec** package.
+
+  
 
 ## Solutions of tests
 
