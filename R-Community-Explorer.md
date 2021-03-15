@@ -58,3 +58,5 @@ Students, please write your name here, and send a link to your solution via emai
 
 Aman Bhatt 
 Aryan Patel
+
+João Vitor F. Cavalcante
