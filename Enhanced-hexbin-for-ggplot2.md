@@ -65,7 +65,7 @@ Please email the results of your tests to the mentors and add a link to your pro
 
 ## Solutions of tests
 
-Students, please post a link to your test results here.
+Students, please post contact information here and send a link to completed test results to the mentors listed above:
 
 * **Student name**: 
 * **Email**: 
