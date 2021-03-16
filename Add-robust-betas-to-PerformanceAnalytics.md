@@ -74,8 +74,6 @@ Students, please post a link to your test results here.
 
   **Program:** B.S. Economic Sciences
 
-  **Solution to Test Exercises [PDF]:** [Solution](https://github.com/jaindhairyahere/RobustBeta-PerformanceAnalytics-GSOC2021)
-
 
 ## References
 
