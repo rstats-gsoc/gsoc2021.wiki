@@ -68,5 +68,6 @@ Irrespective of the challenge, show that us that you are comfortable with git by
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+- Siyi Wei, https://github.com/superp0tat0/mlr3_fairness, https://github.com/superp0tat0/mlr3_fairness/blob/main/Main.pdf
 
 **Note:** mlr3 is always interested in additional projects that fit mlr3's scope. If you are an expert or have at least advanced knowledge in some field (e.g. time series, functional data, anomaly detection, NLP, ...) please shoot us a message.
