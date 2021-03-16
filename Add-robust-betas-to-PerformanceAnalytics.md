@@ -67,8 +67,11 @@ Please email the results of your tests to the mentors and add a link to your pro
 
 Students, please post contact information here, and send a link to the mentors with your test results:
 - **Student name:** Dhairya Jain
+
   **Email:** jaindhairya2001@gmail.com, 18b080006@iitb.ac.in
+
   **University:** Indian Institute of Technology, Bombay
+
   **Program:** B.S. Economic Sciences
 
 
