@@ -301,7 +301,7 @@ Students, please post a link to your test results here.
 
 | STUDENT NAME/GITHUB | TEST RESULTS LINK  |
 |:-------------------: | :------------------: |
-| [[https://github.com/AngelPn][Angeliki Panagopoulou]] | [[https://github.com/AngelPn/matrixStats][AngelPn/matrixStats]] |
+| [Angeliki Panagopoulou](https://github.com/AngelPn) | [[https://github.com/AngelPn/matrixStats][AngelPn/matrixStats]] |
 
 
 [CRAN]: https://cran.r-project.org/
