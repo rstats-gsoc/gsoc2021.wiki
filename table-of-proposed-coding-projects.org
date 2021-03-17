@@ -30,6 +30,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[hyperSpec]]                                           | Potential student  | C Beleites, B Hanson, V Gegzna                                                | (possibly python)   |
 | [[bdtools][Agile app development via bdtools]]                   | Need student       | Tomer Gueta, Thiloshon Nagarajah, Guillaume Body, Sarah Valentin, Vijay Barve | NA                  |
 | [[cleanTS][Automated (AutoML) tool to clean univariate time series at microscales]]                   | Potential student       | Neeraj Dhanraj Bokde | NA                  |
+| [[bugRzilla: Helping submitting issues to R]]                   | Potential student       | Lluís Revilla Sancho, Heather Turner (TBC) | NA                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
