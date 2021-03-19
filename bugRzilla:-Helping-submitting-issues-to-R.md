@@ -51,9 +51,9 @@ Students, please submit your tests resolution (even if you don't complete the ta
 
 Students, please do one or more of the following tests before contacting the mentors above. In parenthesis the skills that will be evaluated. 
 
-- Easy: Find the first 5 issues posted on Bugzilla (Check familiarity with code and data)
-- Medium: Create a function that opens on the browser a desired bug report on Bugzilla. Create some test for the function you created previously. (Level of technical skills)
-- Hard: Propose a **plan** (no need to provide code but it is welcomed) to analyze issues: What questions would be interesting? How would you answer them? (Critical thinking and independence) 
+- Easy: Find the first 5 issues posted on Bugzilla. This can be done with the package or through Bugzilla (Check familiarity with bugRzilla code and Bugzilla).
+- Medium: Create a function that opens on the browser a desired bug report on Bugzilla. Create some tests for the function. (Level of technical skills)
+- Hard: Propose a **plan** (no need to provide code but it is welcomed as example, no need to run it) to analyze issues: What questions would be interesting? How would you answer them? (Critical thinking and independence) 
 
 ## Solutions of tests
 
