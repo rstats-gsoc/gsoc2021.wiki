@@ -19,7 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[RcppSMC Development]]                                 | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South                                  | C++, Rcpp           |
 | [[Addressing bibtex rchck errors]]                      | Need student       | James Balamuta, TBD                                                           | C                   |
 | [[marshal][marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]                 | Need student       | Henrik Bengtsson, TBD                                                         | NA                  |
-| [[matrixStats][matrixStats: Consistent Support for Name Attributes]] | Potential studens      | Jakob Peder Pettersen, Henrik Bengtsson                                       | C                   |
+| [[matrixStats][matrixStats: Consistent Support for Name Attributes]] | Potential students      | Jakob Peder Pettersen, Henrik Bengtsson                                       | C                   |
 | [[Add Conical Optimizer to PortfolioAnalytics]]         | Potential Students | D Martin, P Carl, B Peterson                                                  | NA                  |
 | [[Expected Returns: FactorAnalytics]]                   | Need student       | J Shea, B Peterson, J Mackey, E Biceroglu, S Karla, H Ristov, P Carl          | NA                  |
 | [[mlr3fairness][mlr3fairness: Algorithmic fairness & debiasing]]      | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer               | NA                  |
