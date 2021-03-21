@@ -7,7 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                                            | Status/Results     | Mentors                                                                       | Non-R languages?    |
 |-----------------------------------------------------+--------------------+-------------------------------------------------------------------------------+---------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]                          |                    |                                                                               |                     |
-| [[Factor analysis based on higher-order moments]]       | Need student       | Nathan Lassance, Kris Boudt  |      NA          |
+| [[Factor analysis based on higher-order moments]]       | Potential student  | Nathan Lassance, Kris Boudt  |      NA          |
 | [[re2r back on CRAN]]                                   | Need student       | TD Hocking, Q Wenfeng                                                         | C++                 |
 | [[Animated interactive ggplots]]                        | Need student       | TD Hocking, F Khan                                                            | JavaScript          |
 | [[Port melt to python datatable]]                       | Need student       | P Stetsenko, TD Hocking                                                       | python, C           |
