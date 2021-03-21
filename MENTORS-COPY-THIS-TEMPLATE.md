@@ -1,7 +1,6 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Several approaches exist to extract factors from higher-order moments. There is no unified way to do this factor extraction allowing us to easily compare results. The goal of this GSOC project is to extend the hofa package and include such a systematic approach.
 
 ## Related work
 
