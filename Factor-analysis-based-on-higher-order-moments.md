@@ -40,11 +40,8 @@ EVALUATING mentor then your project will not be accepted. Example:
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- EVALUATING MENTOR: Nathan Lassance is an expert in higher order moment modelling. 
+- Kris Boudt  is an expert in higher order moment modelling and coauthors of various R packages. He has extensive experience with mentoring GSOC projects. 
 
 
 ## Tests
