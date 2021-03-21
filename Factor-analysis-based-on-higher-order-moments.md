@@ -18,7 +18,6 @@ Mentors, please explain how this project will produce a useful package
 for the R community.
 
 ## Mentors
-Nathan Lassance, Kris Boudt
 MENTORS: fill in this part. each project needs 2 mentors. One should
 be an expert R programmer with previous package development
 experience, and the other can be a domain expert in some other field
