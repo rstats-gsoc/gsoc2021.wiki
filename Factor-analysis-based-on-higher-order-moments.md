@@ -1,8 +1,16 @@
 ## Background
 
-Several approaches exist to extract factors from higher-order moments. There is no unified way to do this factor extraction allowing us to easily compare results. The goal of this GSOC project is to extend the hofa package and include such a systematic approach.
+Several factor extraction methods exist based on the covariance matrix. The most well known one being PCA. 
+
+Also higher order moments can be used for factor extraction. The most well know approach being ICA. 
+
+Several other approaches have been proposed for extracting factors from higher order moments. There is no unified way to do this factor extraction allowing to easily compare results. The goal of this GSOC project is to extend the hofa package and include such a systematic approach.
+
+
 
 ## Related work
+
+The hofa package is available at https://github.com/GuanglinHuang/hofa 
 
 What other R packages with similar functionality already exist? Why
 aren't they good enough?
