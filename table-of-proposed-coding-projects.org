@@ -26,7 +26,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[mlr3fairness][mlr3fairness: Algorithmic fairness & debiasing]]      | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer               | NA                  |
 | [[Interactive Graphics for ChemoSpec]]                  | Need student       | Bryan Hanson, Erick Oduniyi                                                   | NA                  |
 | [[Enhanced hexbin for ggplot2]]                         | Potential students | T Philips, D Martin, B Peterson, P Carl                                       | NA                  |
-| [[time-dependent-constraints-in-gfpop][Time-dependent constraints in gfpop]]                 | Need student       | TD Hocking, V Runge                                                           | C++                 |
+| [[time-dependent-constraints-in-gfpop][Time-dependent constraints in gfpop]]                 | Need student       | G Romano, V Runge                                                           | C++                 |
 | [[Add robust betas to PerformanceAnalytics]]            | Need student       | P Carl, D Martin, B Peterson                                                  | NA                  |
 | [[hyperSpec]]                                           | Potential student  | C Beleites, B Hanson, V Gegzna                                                | (possibly python)   |
 | [[bdtools][Agile app development via bdtools]]                   | Need student       | Tomer Gueta, Thiloshon Nagarajah, Guillaume Body, Sarah Valentin, Vijay Barve | NA                  |
