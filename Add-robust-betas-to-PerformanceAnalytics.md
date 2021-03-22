@@ -18,11 +18,13 @@ The idea here is to supplement existing functions in {PerformanceAnalytics} for 
 
 {RobStatTM} is a companion package for the book: "Robust Statistics: Theory and Methods, second edition", <http://www.wiley.com/go/maronna/robust>. This package contains code that implements the robust estimators discussed in the book, as well as the scripts reproducing all the examples in the book.
 
-The candidate will be expected to become familiar with the function `lmrobdetMM` in the {RobStatTM} package available at https://cran.r-project.org/web/packages/RobStatTM/index.html, and especially the computational algorithm used by `lmrobdetMM`.
+The candidate will be expected to become familiar with the function `lmrobdetMM` in the {RobStatTM} package available at https://cran.r-project.org/web/packages/RobStatTM/index.html.
 
 ## Details of your coding project
 
-Examine the `lmrobdetMM` function used to calculate robust betas in BMM; match the capability of that function to CAPM beta functions in {PerformanceAnalytics}. Replace the complex general computation algorithm for `lmrobdetMM` with a simpler, but equally effective algorithm for the two parameter CAPM beta calculation.
+Examine the `lm` function in R and the `lmrobdetMM` function in the {RobStatTM} R package on CRAN, and get familiar with their use to compute a least square fit and a robust regression fit for single factor and multiple factor regression models.  Match the capability of the function `lmrobdetMM` to the several `CAPM.beta` functions in {PerformanceAnalytics}.   Get familiar with those various `CAPM.beta` functions by running the examples in the {PerformanceAnalytics} documentation.  Then use the `lm` function to replicate those results, and use the `lmrobdetMM` function and compare the results with the `lm` results, and explain why any differences occur.
+
+Figure out how to enhance the `CAPM.beta` functions so that they will allow the user to compute:  (1) a robust beta instead of a least-squares (LS) beta, (2) both a LS and a robust betas, and (3) the LS beta only, as the default.
 
 Create functions to tabulate and visualize comparisons between the methods for assessment, or any other visualizations or useful statistical summaries.  This is likely most easily and effectively done using the {fit.models} package available at CRAN.
 
