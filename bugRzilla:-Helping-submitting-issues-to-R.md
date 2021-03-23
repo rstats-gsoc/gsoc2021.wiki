@@ -4,13 +4,15 @@ Changes on R are made by a group of people known as R Core. To notify them of er
 
 Recently there was a [call for help](https://developer.r-project.org/Blog/public/2019/10/09/r-can-use-your-help-reviewing-bug-reports/index.html) from the R Core members that resulted in a [successful increase of closed issues](https://developer.r-project.org/Blog/public/2019/12/16/thanks-for-reviewing-bug-reports/index.html). However, in order to make this more sustained and get R users more involved with reporting and helping to fix R bugs a more permanent solution is needed. 
 
-The goals of the in-development [bugRzilla](https://github.com/llrs/bugRzilla) R package are twofold: make it easier to access data of the R issue tracker, and make it easier to interact with it from R itself. The first goal is almost done, the main goal of this project is the second one. With data of the history of issues, the goal of the project is to make it easier to review issues and to submit a new high-quality issue from R itself.
+The goals of the in-development [bugRzilla](https://github.com/llrs/bugRzilla) R package are twofold: make it easier to access data of the R issue tracker, and make it easier to interact with it from R itself. The first goal is almost done, the main goal of this project is the second one. With data of the history of issues, the goal of the project is to make it easier to review issues and to submit new high-quality issue from R itself. You can see some slides about the idea on [here](https://docs.google.com/presentation/d/1DPELuaTX6IzH9RLlEdN0W9_QZbK9PNjAAFZirC0i_BA/edit?usp=sharing).
 
 ## Related work
 
 While previous effort to interact with bugzilla exists ([bugtractr](https://github.com/mvkorpel/bugtractr/))) they are abandoned, there are errors and they don't allow for any interactions beyond downloading the data. Also they do not provide a way to download data using authenticated means, which for some analysis might be relevant. 
 
 Studies about processes such as bug reporting, review and fixing, can provide a lot of information about the communities involved and provide insights into how the processes work. This can help to identify issues with the processes, which can motivate changes to improve them, or help people find the best way to navigate the processes, knowing what to expect. For instance [this study](https://llrs.dev/2021/01/cran-review/) helped confirm 'semi-periodic' fluctuations on CRAN submissions.
+
+Previously there was a problem with a high number of issues opened that were not relevant to the site or were just requesting for help without consideration of the other sites and means the R project has to help users. To prevent this situation a manual review of each request to join the bugzilla site was implemented. This raised the entry level requirements and might prevent some people to contribute. So providing ways to prevent low quality issues or comments might help to make it easier for newcomers. 
 
 ## Details of your coding project
 
@@ -53,7 +55,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Easy: Find the first 5 issues posted on Bugzilla. This can be done with the package or through Bugzilla (Check familiarity with bugRzilla code and Bugzilla).
 - Medium: Create a function that opens on the browser a desired bug report on Bugzilla. Create some tests for the function. (Level of technical skills)
-- Hard: Propose a **plan** (no need to provide code but it is welcomed as example, no need to run it) to analyze issues: What questions would be interesting? How would you answer them? (Critical thinking and independence) 
+- Hard: Propose a **plan** (no need to provide code but it is welcomed as example, no need to run it) to analyze issues to learn how to make high quality issues: What questions would be interesting? How would you answer them? (Critical thinking and independence) 
 
 ## Solutions of tests
 
