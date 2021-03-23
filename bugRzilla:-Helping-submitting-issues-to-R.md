@@ -58,5 +58,5 @@ Students, please do one or more of the following tests before contacting the men
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+
+- Damodar Dhakad, https://github.com/damodardhakad/, https://github.com/damodardhakad/gsoc-bugRzilla
