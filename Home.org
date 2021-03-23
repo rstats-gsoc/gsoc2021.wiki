@@ -14,7 +14,7 @@ In short, each student selected for a GSoC project will get paid to work on an R
 - After opening communication with project mentors, each student must write an application with a detailed timeline, following our [[application template]]. Successful applications are shared with mentors for feedback before submission of a final application on [[https://summerofcode.withgoogle.com/][Google]].
 - Google will award a certain number of student slots to the R project.
 - The GSOC-R administrators and mentors will rank projects in order of application quality and importance to the R project, and the top projects will be funded.
-- Students get paid a [[https://developers.google.com/open-source/gsoc/help/student-stipends][stipend]] by Google for writing free/open-source R packages for 3 months during the summer.
+- Students get paid a [[https://developers.google.com/open-source/gsoc/help/student-stipends][stipend]] by Google for writing free/open-source R packages for 10 weeks during the summer.
 - Mentors get code written for their project, but no money.
   
 ** Proposed Projects 
