@@ -51,8 +51,8 @@ This project should produce several *small* packages which provide two enhanceme
 Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/r-hyperspec/r-hyperspec.github.io/issues/9) after completing at least one of the tests below. 
 
 - [Claudia Beleites](https://github.com/cbeleites) (<claudia.beleites@chemometrix.gmbh>) - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times;
-- [Vilmantas Gegnza](https://github.com/GegznaV) (<gegznav@gmail.com>) - future maintainer of **hyperSpec**,  biophysicist, data analyst and spectroscopist as well as a lecturer in biostatistics and R at Life Sciences Center, Vilnius University;
-- [Bryan Hanson](https://github.com/bryanhanson), EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
+- [Vilmantas Gegzna](https://github.com/GegznaV) (<gegznav@gmail.com>) - future maintainer of **hyperSpec**,  biophysicist, data analyst and spectroscopist as well as a lecturer in biostatistics and R at Life Sciences Center, Vilnius University;
+- [Bryan Hanson](https://github.com/bryanhanson), (<hanson@depauw.edu>) EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
 
 
 ## Tests
