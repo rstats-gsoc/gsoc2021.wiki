@@ -33,6 +33,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[cleanTS][Automated (AutoML) tool to clean univariate time series at microscales]]                   | Potential student       | Neeraj Dhanraj Bokde | NA                  |
 | [[bugRzilla: Helping submitting issues to R]]                   | Potential student       | Lluís Revilla Sancho, Heather Turner | NA                  |
 | [[ML and macro diffusion indexes]] | Potential Students | Richard O. Excell, Peter Carl | NA |
+| [[Productionizing `bddashbaord`]] | Need student | Rahul Chauhan, Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | NA |
 
 
 Project ideas have a 'Status' column which describes the current
