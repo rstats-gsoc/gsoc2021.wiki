@@ -56,7 +56,7 @@ SECOND MENTOR: Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Ex
 
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
-Aman Bhatt 
-Aryan Patel
-
-João Vitor F. Cavalcante
+1. Name - Aman Bhatt 
+2. Name - Aryan Patel
+3. Name - João Vitor F. Cavalcante
+4. Name - Meet Bhatnagar
