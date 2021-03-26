@@ -34,7 +34,7 @@ Ask some hard questions that will give you insight about how the students write 
  Please modify the suggestions below to make them specific for your project.
 
 - Easy: (1) Download the mcmcse package from CRAN and use the function `ess` on a vector `foo` of length 1e4 randomly drawn from a standard normal distribution. (2) Make a random matrix of size 10 x 10 and produce _only_ the eigenvalues of the matrix.
-- Medium: Implement a quick profile of the the `batchSize()` function using `profvis`
+- Medium: Implement a quick profile of the `batchSize()` function using `profvis`
 - Hard: Write a code for a random walk Metropolis-Hastings algorithm to sample from a 100 dimensional standard normal Gaussian distribution. Focus on efficient implementation of this code. 
 
 ## Solutions of tests
@@ -43,4 +43,5 @@ Students, please post a link to your test results here.
 
 
 | S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
-|-------|--------------|----------------|-------------------|
+
+| 01 | Akhil Kumar Jha | https://github.com/theakhiljha | https://github.com/theakhiljha/mcmcse_GSOC_2021 |
