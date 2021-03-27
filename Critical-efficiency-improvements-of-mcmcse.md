@@ -11,9 +11,17 @@ There are a few other packages in R that do univariate effective sample size cal
 ## Details of your coding project
 
 The following would be the primary tasks of the students
-- Improve `batchSize()` function: for large matrices, this function is a prime bottleneck function and is integral to the smooth functioning of most other functions. The goal is to identify the bottlenecks and see whether it can be moved to Rcpp. This may be challenging, since the function utilizes the already fast `ar` implementations.
-- `Rcpp` contains some useful sugar functions for large matrices that should be integrated into the current code. This may require changing from `RcppArmadillo` to `Rcpp` in certain situations
-- Calculating determinants and eigenvalues of unstable matrices, produces some numerical instabilities. A series of tests need to be designed to verify whether the package is immune against these instabilities. 
+1. Improve `batchSize()` function: for large matrices, this function is a prime bottleneck function and is integral to the smooth processing of most other functions in the package. The goal is to identify the bottlenecks and see whether it can be moved to Rcpp. This may be challenging, since the function utilizes the already fast `ar` implementations.
+2. Develop new `batchSize()`: The student will be responsible to code the batch size calculations of [Andrews (1991)](https://www.jstor.org/stable/2938229) and compare the implementations with the current function. This will require statistical knowledge and background reading in addition to coding aptitude.
+3. `Rcpp` contains some useful sugar functions for large matrices that should be integrated into the current code. This may require changing from `RcppArmadillo` to `Rcpp` in certain situations. Detailed efficiency tests must be run to ensure computational gains in various setups.
+4. Calculating determinants and eigenvalues of unstable matrices produces some numerical instabilities. A series of tests need to be designed to verify whether the package is immune against these instabilities. Robust understanding of matrix linear algebra will be useful.
+5. Integration with `roxygen2` must be implemented as part of the project. This will lead to cleaner documentation.
+6. There are some instances of corner cases where the package currently returns error or warning messages. Such cases have been identified and as part of the project, these will need to be handled by the `mcse.multi` function. 
+7. On the completion of the above tasks, a detailed user-testing script will be designed for help in all future developments. This package is a long-term project and such a script will help future developers.
+
+## Ideal Student
+
+An ideal student for this project is one who has taken sufficient courses in statistics, is aware of Monte Carlo strategies, has experience with Rcpp, C++, and vectorizations in R.  
 
 ## Expected impact
 
@@ -34,8 +42,8 @@ Ask some hard questions that will give you insight about how the students write 
  Please modify the suggestions below to make them specific for your project.
 
 - Easy: (1) Download the mcmcse package from CRAN and use the function `ess` on a vector `foo` of length 1e4 randomly drawn from a standard normal distribution. (2) Make a random matrix of size 10 x 10 and produce _only_ the eigenvalues of the matrix.
-- Medium: Implement an efficiency profile of the `batchSize()` function using `profvis`
-- Hard: Write a code for a random walk Metropolis-Hastings algorithm to sample from a 100 dimensional standard normal Gaussian distribution. Focus on efficient implementation of this code. 
+- Medium: Implement an efficiency profile of the `batchSize()` function using `profvis`. Do this for varying sizes of input matrices.
+- Hard: (1) Write a code for a random walk Metropolis-Hastings algorithm to sample from a 100 dimensional standard normal Gaussian distribution. Focus on efficient implementation of this code. (2) Calculate the effective sample size as described in [this paper](https://arxiv.org/abs/1512.07713) in a way that is numerically stable, and does not utilize any inbuilt functions. **Make sure you write your own function for this**
 
 ## Solutions of tests
 
