@@ -12,7 +12,7 @@ Toby Dylan Hocking initiated the project in 2013, and Susan VanderPlas
 Faizan Khan (2016-2017), and Vivek Kumar (2018) have provided important
 contributions during previous GSOC projects.
 
-[[http://members.cbio.mines-paristech.fr/~thocking/animint2-manual/Ch02-ggplot2.html][The animint2 manual]] is the definitive reference on how to design data visualizations using animint2.
+[[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch02-ggplot2.html][The animint2 manual]] is the definitive reference on how to design data visualizations using animint2.
 ** Related work
 
 Standard R graphics are based on the pen and paper model, which makes
