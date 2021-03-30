@@ -6,10 +6,13 @@ ecosystem. While many aspects of the R ecosystem are continuously expanding in p
 As more sub-communities and diverse members are added to the R community, and newer tools developed, continuous monitoring and reporting of developments within the R ecosystem will help potential contributors get involved.
 
 Tracking topics of interest on Twitter among #rstats users and tweet trends will facilitate engagement and understanding of usage growth patterns, while giving insights to the activeness of the global #rstats community. For conferences like useR!, we are thinking that a Twitter dashboard would be helpful in attracting sponsorship as it gives potential sponsors an insight into how much chatter the conference gets on Twitter. Most events are virtual these days, and people often rely on social media channels to share important resources and keep community engagement alive.
+Other smaller local/regional conferences including satRdays could also benefit from having a Twitter dashboard for their conferences.
 
 # Related work
 
-[R Community Explorer](https://github.com/benubah/r-community-explorer) began in 2019 as a GSoC project that focused on aggregating information about R User Groups, R-Ladies Chapters and R-GSoC projects. The static dashboards render this information via interactive visualizations and data-widgets. However, R Community Explorer is still far from being a complete exploration of the R community. Many aspects of the R ecosystem including Twitter, GitHub, CRAN, and R Events (e.g., conferences like [rstudio::global](https://global.rstudio.com/student/catalog)) remain valuable potential additions.
+[R Community Explorer](https://github.com/benubah/r-community-explorer) began in 2019 as a GSoC project that focused on aggregating information about R User Groups, R-Ladies Chapters and R-GSoC projects. The static dashboards render this information via interactive visualizations and data-widgets. However, R Community Explorer is still far from being a complete exploration of the R community. Many aspects of the R ecosystem including Twitter remain potential valuable additions.
+
+This [shinydashboard](https://gadenbuie.shinyapps.io/tweet-conf-dash/) by Garrick depends on Shiny. R Community Explorer is static and does not depend on Shiny at the moment. A Shiny solution requires more resources to serve a global audience than a static website.
 
 # Details of your coding project
 
