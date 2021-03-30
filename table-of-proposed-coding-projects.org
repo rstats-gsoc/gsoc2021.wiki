@@ -35,7 +35,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ML and macro diffusion indexes]] | Potential Students | Richard O. Excell, Peter Carl | NA |
 | [[Productionizing `bddashbaord`]] | Need student | Rahul Chauhan, Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | NA |
 | [[Critical efficiency improvements of mcmcse]] | Potential Student | Dootika Vats, James Flegal | C++ |
-
+| [[RSQLiteAdmin Visualisation Tools]]                  | Needs Students      | Vijay Barve, Thiloshon Nagarajah, Narayani Barve, Marlon Cobos, Divyansh Chawla                                                  | NA                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
