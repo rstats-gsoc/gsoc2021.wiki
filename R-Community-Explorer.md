@@ -18,15 +18,17 @@ This [shinydashboard](https://gadenbuie.shinyapps.io/tweet-conf-dash/) by Garric
 
 1. Twitter exploration of #rstats tweets via Twitter API based on `rtweet` R package.
   
-Some coding expectations here are: extracting as many past #rstats tweets as possible, updating this archived data daily with the latest #rstats tweets, tidying this data and storing it, obtaining the frequency and average of #rstats tweets per day/week/month, trending #rstats topics per day/week/month, most interesting #rstats Twitter content, most popular #rstats Twitter accounts, etc. 
+Some coding expectations here are: reading our archive log of #rstats tweets into an R session, obtaining the frequency and average of #rstats tweets per day/week/month, trending #rstats topics per day/week/month, most interesting #rstats Twitter content, most popular #rstats Twitter accounts, etc. 
 
 Visualize this data using `flexdashboard` or a HTML dashboard using JavaScript.
 
-Please find some ideas here: https://gadenbuie.shinyapps.io/tweet-conf-dash/
+Please find some visualization ideas here: https://gadenbuie.shinyapps.io/tweet-conf-dash/
 
 2. Adapt the achievements in (1) above to serve a similar purpose for useR! 2021 tweets (explore #useR2021 tweets and produce a dashboard). For a conference such as this that is planned to be global and community focused, a way to track/explore social interaction via Twitter during the conference could be helpful.
 
 3. Setup pipelines using CI/CD to facilitate the ETL of related Twitter data daily and hourly. Document and package the results of (2) above such that other useR! or related conferences could use the tool for future events.
+
+4. Setup a way to customize the styling of the dashboard to serve different occasions.
 
 # Skills
 
