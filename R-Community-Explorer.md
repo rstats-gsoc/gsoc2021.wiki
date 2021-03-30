@@ -18,9 +18,9 @@ This [shinydashboard](https://gadenbuie.shinyapps.io/tweet-conf-dash/) by Garric
 
 1. Twitter exploration of #rstats tweets via Twitter API based on `rtweet` R package.
   
-Some coding expectations here are: reading our archive log of #rstats tweets into an R session, obtaining the frequency and average of #rstats tweets per day/week/month, trending #rstats topics per day/week/month, most interesting #rstats Twitter content, most popular #rstats Twitter accounts, etc. 
+Some coding expectations here are: reading our archive of #rstats tweets into an R session which is stored in folders, obtaining some stats including the frequency and average of #rstats tweets per day/week/month, trending #rstats topics per day/week/month, most interesting #rstats Twitter content, most popular #rstats Twitter accounts, etc. 
 
-Visualize this data using `flexdashboard` or a HTML dashboard using JavaScript. Word-counts or wordclouds are also a good idea.
+Visualize this data using `flexdashboard` or a HTML dashboard using JavaScript. Word-counts/wordclouds are also a good idea. Consider using the `crosstalk` package to allow visualizing data for a range of time.
 
 Please find some visualization ideas here: https://gadenbuie.shinyapps.io/tweet-conf-dash/
 
