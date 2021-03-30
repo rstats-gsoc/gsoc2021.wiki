@@ -8,7 +8,7 @@
 
 The usefulness of the package would be benefited greatly if some descriptive statistics and visualisation tools are added. Such statistics and distinct types of plots would help in exploring data and allow users to detect patterns and irregularities that are commonly present in large datasets.
 ## Related work
-Other R packages support plotting data via writing code and are domain specific to the kind of functionality they provide. For eg: package PerformanceAnalytics provides plots for risk analysis. This project aims to implement tools that could be used to explore the data and give a general idea of the information present. These explorations are not meant to offer detailed analysis but rather to help users in initial steps of data visualization and/or data cleaning procedures. 
+Other R packages support plotting data via writing code and are domain specific to the kind of functionality they provide. For eg: package _PerformanceAnalytics_ provides plots for risk analysis. This project aims to implement tools that could be used to explore the data and give a general idea of the information present. These explorations are not meant to offer detailed analysis but rather to help users in initial steps of data visualization and/or data cleaning procedures. 
 ## Details of your coding project
 
 The student will need to implement functions (both back-end and front-end) for the following:
@@ -40,7 +40,7 @@ Students, please do one or more of the following tests before contacting the men
 * Easy: Install the package rsqliteadmin from CRAN and play around with all the features. Create a database, add a table and import some data. Edit, search and export it.
 * Medium 1: Plot a time-series line chart on a dataset of your choice with different variables in a single chart. Customize it to make it clear and insightful.
 * Medium 2: Create a simple package using the Golem R package that contains a Shiny application to view the chart above.
-* Hard: Implement a “select/deselect all” button in the export data module of the rsqliteadmin package. Submit a pull request for the same.
+* Hard: Implement a “select/deselect all” button in the export data module of the _rsqliteadmin_ package. Submit a pull request for the same.
 
 ## Solutions of tests
 
