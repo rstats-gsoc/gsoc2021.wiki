@@ -66,3 +66,4 @@ Students, please write your name here, and send a link to your solution via emai
 3. Name - João Vitor F. Cavalcante
 4. Name - Meet Bhatnagar
 5. Name - Howard Baek
+6. Name - Aris Zagakos
