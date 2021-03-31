@@ -47,6 +47,9 @@ SECOND MENTOR: Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Ex
 
 # Tests
 
+1. Use this data (https://github.com/benubah/r-community-explorer/blob/master/docs/R_Events.rds) to create a simple `flexdashboard` 
+
+2. Add interactivity using the `crosstalk` package - update the `flexdashboard` in (1) above. You can get ideas from this blog post: https://www.r-bloggers.com/2021/03/servershiny-less-dashboards-with-r-htmlwidgets-and-crosstalk/
 
 # Solutions of tests
 
