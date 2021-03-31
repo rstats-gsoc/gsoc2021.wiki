@@ -28,7 +28,6 @@ This project will help users gauge a general summary about the data through a GU
 Students, please contact mentors below after completing at least one of the tests below.
 
 * EVALUATING MENTOR: Vijay Barve vijay.barve@gmail.com is a biodiversity data scientist and has been a GSoC student and mentor since 2012 with the R project organization. Vijay has contributed to several packages on CRAN.
-* Thiloshon Nagarajah thiloshon@gmail.com is the Shiny lead of the bdverse development team. He was past GSoC and GCI student for Fedora Project, Sahana Foundation and R Language. Thiloshon joined bdverse through Google Summer of Code in 2017 and has been a student, contributor, mentor and now a core member of the bdverse team.
 * Narayani Barve narayani.ku@gmail.com is a biodiversity informatics scientist and was a GSoC student (2014) as well as a mentor (2016-2019) with the R project organization. She developed the package ENMGadgets and has contributed to various other R packages. She has extensive experience working with spatial information and large scale databases.
 * Marlon Cobos manubio13@gmail.com is an ecologist and biogeographer that has developed and contributed to various R packages related to species distributions and macroecology (e.g., rangemap, nichevol, kuenm). He has participated in GSoC as a student and mentor since 2018. 
 * Divyansh Chawla code.divyansh@gmail.com designed and implemented the rsqliteadmin package as a student developer in GSOC 2020. 
