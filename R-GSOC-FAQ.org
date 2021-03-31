@@ -1,3 +1,10 @@
+** How can I register to be a mentor?
+
+Please do the following: 
+- sign up for the email list / google group https://groups.google.com/forum/#!forum/gsoc-r
+- post a project idea and put your name/email as mentor
+- when the time comes, you will be invited as a mentor on https://summerofcode.withgoogle.com/
+
 ** I am a university professor, can I mentor one of my students?
 
 First of all, it is not OK to favor students from the same institution (all student applications for a project must be considered). The official GSOC rules state: "UNIVERSITIES: If you are a university, we expect you to select students outside of your program. Selecting students from your university is okay (1 student tops) but if you accept more than 1 student from your university you likely won't be accepted into GSoC again. You should be bringing new students into your project." Therefore, for R project to be accepted as an organization in future editions of GSOC, accepting students from the same institution as their mentor needs to be an exception (not the rule).
