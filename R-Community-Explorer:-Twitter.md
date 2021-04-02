@@ -67,4 +67,4 @@ Students, please write your name here, and send a link to your solution via emai
 4. Name - Meet Bhatnagar
 5. Name - Howard Baek
 6. Name - Aris Zagakos
-6. Name - Anushka Gupta
+7. Name - Anushka Gupta
