@@ -85,5 +85,8 @@ Students, please post a link to your test results here.
    Abhirup Sahoo, https://github.com/abhirup7, https://github.com/abhirup7/GSOC
 
    Chaitanya Kulkarni, https://github.com/Chaitany1729, https://github.com/Chaitany1729/GSoC_SLOPE_tests
+  
+   Kushagra Gupta, [Github](https://github.com/kushagragpt99/), [Test results](https://github.com/kushagragpt99/GSoC_ABSLOPE_tests_2021)
+
 
 
