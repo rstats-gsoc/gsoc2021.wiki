@@ -54,3 +54,5 @@ SECOND MENTOR: Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Ex
 # Solutions of tests
 
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
+
+1. Name - Anushka Gupta
