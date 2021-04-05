@@ -74,5 +74,6 @@ Students, please post a link to your test results here.
   RESULTS.
 | STUDENT NAME/GITHUB | TEST RESULTS LINK  |
 |---------------------+--------------------|
-| [[https://github.com/Mark-Nawar][Mark Nawar]]        | [[https://github.com/Mark-Nawar/evilRegex][test results(easy/medium]] |
+| [[https://github.com/Mark-Nawar][Mark Nawar]]        | [[https://github.com/Mark-Nawar/evilRegex][test results(easy/medium)]] |
+| [[https://github.com/Mark-Nawar][Mark Nawar]]        | [[https://github.com/Mark-Nawar/cppinterface][test results(Hard)]] |
 | [[https://github.com/Hangzhi][Yiwei Dai]]        | [[https://github.com/Hangzhi/re2r_prepare/blob/master/task1.md][test results]] |
