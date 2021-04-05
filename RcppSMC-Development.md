@@ -53,5 +53,6 @@ All of these mentors have contributed to the RcppSMC project.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+- Ilya Zarubin, https://github.com/ilyaZar:
+1. https://github.com/ilyaZar/SVmodelExamples
+2. https://github.com/ilyaZar/SVmodelRcppSMC
