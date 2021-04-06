@@ -27,7 +27,9 @@ This project will introduce a new R package that can be a stepping stone in Auto
 Please get in touch after completing at least one of the tests below.
 
 EVALUATING MENTOR: Neeraj Dhanraj Bokde, Postdoctoral researcher, Aarhus University, Denmark <neerajdhanraj@gmail.com>. Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor (https://summerofcode.withgoogle.com/archive/2020/projects/5767451238727680/).
-Co-mentor: NDY <xyz>
+
+Co-mentor: Andrés E. Feijóo-Lorenzo, Associate Professor, University of Vigo, Spain <afeijoo@uvigo.gal>.
+Andrés is Ph.D. in Electrical Engineering and having a huge experience in wind energy analysis.
 
 
 
