@@ -39,7 +39,7 @@ Students, please do one or more of the following tests before
 contacting the mentors above.
 
 - Easy: Download the 'imputeTestbench' package and demonstrate it with a naturally occurring time series. Document it with RMarkdown.
-- Medium: Suggest possible updates or a new feature you would like to include in the next version of the 'imputeTestench' package.
+- Medium: Suggest possible updates or a new feature you would like to include in the next version of the 'imputeTestbench' package.
 - Hard: Develop a dummy code of 5 functions and a vignette and pass it with no Error/Warning/Note through https://win-builder.r-project.org/
 
 ## Solutions of tests
@@ -47,3 +47,10 @@ contacting the mentors above.
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+
+
+
+
+| S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
+|-------|--------------|----------------|-------------------|
+|     1 | Mayur Shende |[Mayur1009](https://github.com/Mayur1009)| [Tests](https://github.com/Mayur1009/GSoC21) |
