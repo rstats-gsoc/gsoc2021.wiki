@@ -134,7 +134,7 @@ be selected.
     grad.desc() example the plot list should be something like
     list(contour=ggplot(), objective=ggplot(),
     time=list(variable="iteration", ms=2000)).
-- Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint
+- Hard: write a [[https://github.com/tdhock/animint2/wiki/Testing][testthat unit test]] based on one of your Animint
   visualizations. Fork animint and add a renderer test (using
   animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then
   send us a Pull Request. Upload a screencast to youtube that shows
@@ -147,5 +147,6 @@ be selected.
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- Amol Shah, [[https://github.com/AmolGirishShah/Animated_interactive_ggplots_GSoC_Tasks][Test Results]]
 
 
