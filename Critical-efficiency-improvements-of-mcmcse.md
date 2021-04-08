@@ -13,11 +13,12 @@ There are a few other packages in R that do univariate effective sample size cal
 The following would be the primary tasks of the students
 1. Improve `batchSize()` function: for large matrices, this function is a prime bottleneck function and is integral to the smooth processing of most other functions in the package. The goal is to identify the bottlenecks and see whether it can be moved to Rcpp. This may be challenging, since the function utilizes the already fast `ar` implementations.
 2. Develop new `batchSize()`: The student will be responsible to code the batch size calculations of [Andrews (1991)](https://www.jstor.org/stable/2938229) and compare the implementations with the current function. This will require statistical knowledge and background reading in addition to coding aptitude.
-3. `Rcpp` contains some useful sugar functions for large matrices that should be integrated into the current code. This may require changing from `RcppArmadillo` to `Rcpp` in certain situations. Detailed efficiency tests must be run to ensure computational gains in various setups.
-4. Calculating determinants and eigenvalues of unstable matrices produces some numerical instabilities. A series of tests need to be designed to verify whether the package is immune against these instabilities. Robust understanding of matrix linear algebra will be useful.
-5. Integration with `roxygen2` must be implemented as part of the project. This will lead to cleaner documentation.
-6. There are some instances of corner cases where the package currently returns error or warning messages. Such cases have been identified and as part of the project, these will need to be handled by the `mcse.multi` function. 
-7. On the completion of the above tasks, a detailed user-testing script will be designed for help in all future developments. This package is a long-term project and such a script will help future developers.
+3. Create `mcse` object class: The output of `mcse.multi` produces a list that saves integral information about the Monte Carlo standard errors in the Markov chain. In addition, it saves information about batch size used, methods employed, etc. Since output from `mcse.multi` can be utilized and used by other external packages, it would be essential to make this list identifiable with a class. 
+4. `Rcpp` contains some useful sugar functions for large matrices that should be integrated into the current code. This may require changing from `RcppArmadillo` to `Rcpp` in certain situations. Detailed efficiency tests must be run to ensure computational gains in various setups.
+5. Calculating determinants and eigenvalues of unstable matrices produces some numerical instabilities. A series of tests need to be designed to verify whether the package is immune against these instabilities. Robust understanding of matrix linear algebra will be useful.
+6. Integration with `roxygen2` must be implemented as part of the project. This will lead to cleaner documentation.
+7. There are some instances of corner cases where the package currently returns error or warning messages. Such cases have been identified and as part of the project, these will need to be handled by the `mcse.multi` function. 
+8. On the completion of the above tasks, a detailed user-testing script will be designed for help in all future developments. This package is a long-term project and such a script will help future developers.
 
 ## Ideal Student
 
