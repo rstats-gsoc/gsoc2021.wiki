@@ -155,4 +155,4 @@ Students, please post a link to your test results here.
 | S No. | STUDENT NAME           | GITHUB PROFILE | TEST RESULTS LINK |  
 |-------|------------------------|----------------|-------------------|  
 |     1 |Aarnob Guha             |KW781           |  https://github.com/KW781/nls-improvements-Tests                     |
-|     2 |Arkajyoti Bhattacharjee |ArkaB-DS        |  https://github.com/ArkaB-DS/Improvements-to-nls--Solutions-to-Tests |
+|     2 |Arkajyoti Bhattacharjee |[ArkaB-DS](https://github.com/ArkaB-DS)        |  https://github.com/ArkaB-DS/Improvements-to-nls--Solutions-to-Tests |
