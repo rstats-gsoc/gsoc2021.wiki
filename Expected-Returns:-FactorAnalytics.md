@@ -136,6 +136,7 @@ mentors)
 
 - Thummanoon Kunanuntakij, [Github](https://github.com/gentlerainsky), [Test Results](https://github.com/gentlerainsky/GSOC-2021-R-Expected-Returns-FactorAnalytics)
 
+- Jiarui Wang, [Test Result](https://github.com/JiaruiWang-Jill/rstats-gsoc2021)
 ## References
 
 [Ilmanen, Anti. 2011. “Expected Returns.” John Wiley & Sons Ltd. ISBN: 978-1-119-99072-7](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727)
