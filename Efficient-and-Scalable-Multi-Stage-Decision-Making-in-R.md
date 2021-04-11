@@ -38,5 +38,6 @@ Hard: Since the core code should be implemented in C/C++. Write a simple package
 ## References
 
 [1] Rosenblum M, Fang E, Liu H. Optimal, two-stage, adaptive enrichment designs for randomized trials using sparse linear programming, 2017.
+
 [2] Mehrotra S. On the implementation of a primal-dual interior point method. SIAM Journal on optimization, 1992, 2(4): 575-601.
 
