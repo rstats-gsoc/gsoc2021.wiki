@@ -45,6 +45,8 @@ EVALUATING MENTOR: Ben Ubah (ubah.ben22@gmail.com) is the primary maintainer of 
 
 SECOND MENTOR: Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past mentor for this project and a data scientist at LabCorp.
 
+BACKUP MENTOR: Gergely Daroczi daroczig@rapporter.net is the author of eg `pander`, `botor` and `logger` packages. He is a Director of Data Ops at System1, and the organizer of the Budapest Users of R Network, the first satRday conference, and the European R Users Meeting 2018.
+
 # Tests
 
 1. Use this data (https://github.com/benubah/r-community-explorer/blob/master/docs/R_Events.rds) to create a simple `flexdashboard` 
