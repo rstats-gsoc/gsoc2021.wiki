@@ -58,3 +58,10 @@ Interested students new to R will benefit from the first (free) class in [Tree-B
 * Marcelo C. Medeiros, Gabriel F. R. Vasconcelos, Álvaro Veiga & Eduardo Zilberman (2021) Forecasting Inflation in a Data-Rich Environment: The Benefits of Machine Learning Methods, Journal of Business & Economic Statistics, 39:1, 98-119, DOI: 10.1080/07350015.2019.1637745 [Available here](https://www.researchgate.net/publication/334155178_Forecasting_Inflation_in_a_Data-Rich_Environment_The_Benefits_of_Machine_Learning_Methods)
 
 * James, Gareth, Daniela Witten, Trevor Hastie, and Robert Tibshirani. “An Introduction to Statistical Learning.” Springer Texts in Statistics (2013). doi:10.1007/978-1-4614-7138-7. [Available here](https://www.statlearning.com/)
+
+
+## Test Solutions
+
+| S No. | STUDENT NAME | GITHUB PROFILE | TEST RESULTS LINK |
+|-------+--------------+----------------+-------------------|
+|     1 | Rishi R | [[https://github.com/Rishi0812][Rishi0812]] | [[https://github.com/Rishi0812/GSoC_2021--ML_for_macro_diffusion_indexes_tests][/GSoC_2021--ML_for_macro_diffusion_indexes_tests]] |
