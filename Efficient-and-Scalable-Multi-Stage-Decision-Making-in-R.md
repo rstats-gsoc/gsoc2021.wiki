@@ -23,8 +23,9 @@ The delivered R packages will provide an efficient tool that can solve a wide cl
 
 ## Mentors
 
-Evaluating Mentor: Ethan Fang, Assistant Professor, Penn State University, xxf13@psu.edu, which is an expert of sequential decision making and has previous GSOC experience in 2020.
-The other mentor is Tuo Zhao (Assistant Professor, Georgia Tech, tourzhao@gatech.edu), which is an expert of developing statistical software  and has previous GSOC experiences from 2010 to 2020.
+Evaluating Mentor: Ethan Fang (Assistant Professor, Penn State University, xxf13@psu.edu), which is an expert of sequential decision making. He served as a GSOC mentor in 2020 and supervised the project "R Library for Multi-Stage Adaptive Enrichment Design". The package is now at the final stage of testing, and the GitHub repo can be found at https://github.com/cliang1453/maed.
+
+The other mentor is Tuo Zhao (Assistant Professor, Georgia Tech, tourzhao@gatech.edu), which is an expert of developing statistical software. He was the GSOC student developer in 2010-2012, and served as the mentor in 2013-2020. He has developed popular R packages for statistical machine learning such as huge (https://cran.r-project.org/web/packages/huge/index.html), Picasso (https://cran.r-project.org/web/packages/picasso/index.html) and flare (https://cran.r-project.org/web/packages/flare/index.html). The number of downloads of his packages in the past five years is over 500,000.
 
 ## Tests
 
