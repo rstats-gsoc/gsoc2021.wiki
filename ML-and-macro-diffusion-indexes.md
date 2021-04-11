@@ -66,7 +66,6 @@ Interested students new to R will benefit from the first (free) class in [Tree-B
 \
 ***
 
-|     1 | Rishi R | | [https://github.com/Rishi0812/GSoC_2021-ML_for_macro_diffusion_indexes_tests] |
+|     1 | Rishi R | | [Link](https://github.com/Rishi0812/GSoC_2021-ML_for_macro_diffusion_indexes_tests) |
 
-***
 
