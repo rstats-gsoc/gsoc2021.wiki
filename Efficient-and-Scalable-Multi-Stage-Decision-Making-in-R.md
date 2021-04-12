@@ -43,3 +43,7 @@ Hard: Since the core code should be implemented in C/C++. Write a simple package
 
 [2] Mehrotra S. On the implementation of a primal-dual interior point method. SIAM Journal on optimization, 1992, 2(4): 575-601.
 
+## Solutions of tests
+
+Students, please post a link to your test results here.
+- Student name: Minshuo Chen, [test_results](https://github.com/minshuochen/GSOC2021_test).
