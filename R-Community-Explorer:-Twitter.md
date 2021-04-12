@@ -28,7 +28,7 @@ Please find some visualization ideas here: https://gadenbuie.shinyapps.io/tweet-
 
 3. Setup pipelines using CI/CD to facilitate the ETL of related Twitter data daily and hourly. Document and package the results of (2) above such that other useR! or related conferences could use the tool for future events.
 
-4. Setup a way to customize the styling of the dashboard to serve different occasions.
+4. Setup a way to customize the CSS styling of the dashboard to serve different occasions.
 
 # Skills
 
@@ -63,11 +63,8 @@ BACKUP MENTOR: Gergely Daroczi daroczig@rapporter.net is the author of eg `pande
 
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
-1. Name - Aman Bhatt 
-2. Name - Aryan Patel
-3. Name - João Vitor F. Cavalcante
-4. Name - Meet Bhatnagar
-5. Name - Howard Baek
-6. Name - Aris Zagakos
-7. Name - Anushka Gupta
-8. Name - Rashmitha Challa
+1. Name - Aryan Patel
+2. Name - João Vitor F. Cavalcante
+3. Name - Meet Bhatnagar
+4. Name - Aris Zagakos
+5. Name - Anushka Gupta
