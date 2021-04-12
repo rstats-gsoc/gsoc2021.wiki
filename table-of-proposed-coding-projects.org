@@ -37,6 +37,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Productionizing `bddashbaord`]] | Need student | Rahul Chauhan, Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | NA |
 | [[Critical efficiency improvements of mcmcse]] | Potential Student | Dootika Vats, James Flegal | C++ |
 | [[RSQLiteAdmin Visualisation Tools]]                  | Need Student      | Vijay Barve, Thiloshon Nagarajah, Narayani Barve, Marlon Cobos, Divyansh Chawla                                                  | NA                  |
+| [[Evolving bdchecks: a biodiversity data quality checks framework]]                  | Student Proposed      | Povilas Gibas, Tomer Gueta, Vijay Barve                                                  | NA                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
