@@ -25,7 +25,7 @@ Visualizing events on a world map, stats on global and regional events, and by e
 
 4. Setup pipelines using CI/CD (e.g. GitHub Actions) to facilitate the ETL of related data daily. 
 
-5. Restyling of the resulting `flexdashboard` dashboards.
+5. Restyling of the resulting `flexdashboard` dashboards using CSS.
 
 # Skills
 
