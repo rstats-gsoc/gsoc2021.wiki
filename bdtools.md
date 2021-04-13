@@ -62,6 +62,7 @@ Students, please contact mentors below after completing at least one of the test
 * Guillaume Body uillaume.body@ofb.gouv.fr is an ecologist in the French Agency of Biodiversity (OFB) in charge of terrestrial vertebrates monitoring. He represents OFB in the Enetwild consortium and proposed the evolution of the Darwin core.
 * Sarah Valentin sarah.valentin28@gmail.com is a veterinarian, PhD in informatics, working in the French Agency of Biodiversity (OFB) as ENETWILD project.
 * Vijay Barve vijay.barve@gmail.com is the author and maintainer of bdvis and a key member in the bdverse development team. Vijay is a biodiversity data scientist and has been a GSoC student and mentor since 2012 with the R project organization. Vijay has contributed to several packages on CRAN.
+* Sunny Dhoke sunnydhoke22@gmail.com was the student lead for the DevOps project during GSoC 2020. His insights and industry experience will be invaluable to sport this infrastructural project. 
 
 # Tests
 
