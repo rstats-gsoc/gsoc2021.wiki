@@ -58,5 +58,5 @@ BACKUP MENTOR: Gergely Daroczi daroczig@rapporter.net is the author of eg `pande
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
 1. Name - Anushka Gupta
-2. Name - Meet Bhatnagar
+2. Name - Meet Bhatnagar - [Tests Solutions](https://github.com/MeetDarkPow/R-Conference-Explorer)
 3. Name - Aman Bhatt
