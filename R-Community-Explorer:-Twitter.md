@@ -64,7 +64,7 @@ BACKUP MENTOR: Gergely Daroczi daroczig@rapporter.net is the author of eg `pande
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
 1. Name - Aryan Patel
-2. Name - João Vitor F. Cavalcante
+2. Name - João Vitor F. Cavalcante - [Test solution](https://github.com/jvfe/rtweet-exploration)
 3. Name - Meet Bhatnagar
 4. Name - Aris Zagakos
 5. Name - Anushka Gupta
