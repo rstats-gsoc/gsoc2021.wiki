@@ -59,4 +59,4 @@ Students, please write your name here, and send a link to your solution via emai
 
 1. Name - Anushka Gupta
 2. Name - Meet Bhatnagar - [Tests Solutions](https://github.com/MeetDarkPow/R-Conference-Explorer)
-3. Name - Aman Bhatt
+3. Name - Aman Bhatt - [Tests Solutions](https://github.com/bhattcodes/R-Conference-Events-Explorer)
