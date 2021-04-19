@@ -57,6 +57,6 @@ BACKUP MENTOR: Gergely Daroczi daroczig@rapporter.net is the author of eg `pande
 
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
-1. Name - Anushka Gupta
+1. Name - Anushka Gupta- [Tests Solutions](https://github.com/Anushka7310/conference-explorer)
 2. Name - Meet Bhatnagar - [Tests Solutions](https://github.com/MeetDarkPow/R-Conference-Explorer)
 3. Name - Aman Bhatt - [Tests Solutions](https://github.com/bhattcodes/R-Conference-Events-Explorer)
