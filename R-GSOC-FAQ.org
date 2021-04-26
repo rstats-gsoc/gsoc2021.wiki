@@ -22,7 +22,7 @@ Each GSOC mentor should be ready to spend some time advising their student on th
 
 ** When will projects be evaluated/accepted/dropped?
 
-After the hard deadline for student applications to Google, mentors and org admins will rate all student applications. Google will assign us funding for a certain number of students, and only the top projects will be funded.
+After the hard deadline for student applications to Google, mentors and org admins will rate all student applications (by writing comments for each proposal). Google will assign us funding for a certain number of students, and only the top projects will be funded. In this context "top" is determined by consensus among mentors/admins in the proposal comments.
 
 ** After a mentor has written a project idea, how much time should he/she expect to spend reviewing potential students? 
 
