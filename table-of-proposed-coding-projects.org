@@ -17,7 +17,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Adding-Adaptive-Bayesian-SLOPE-(ABSLOPE)-to-the-SLOPE-Package][Adaptive Bayesian SLOPE (ABSLOPE)]]                   | Need student       | Johan Larsson, Jonas Wallin                                                   | C++                 |
 | [[R Community Explorer: Twitter]]                                | Potential students       | Ben Ubah, Rick Pack, Gergely Daroczi | Javascript          |
 | [[R Conference Events Explorer]]                                | Potential students       | Ben Ubah, Rick Pack, Gergely Daroczi                                                          | Javascript          |
-| [[Improvements to the poorman package]]                 | Need student       | Nathan Eastwood, J Shea                                                      | NA                  |
+| [[Improvements to the poorman package]]                 | Potential students       | Nathan Eastwood, J Shea                                                      | NA                  |
 | [[RcppSMC Development]]                                 | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South                                  | C++, Rcpp           |
 | [[Addressing bibtex rchck errors]]                      | Need student       | James Balamuta, TBD                                                           | C                   |
 | [[marshal][marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]                 | Need student       | Henrik Bengtsson, TBD                                                         | NA                  |
