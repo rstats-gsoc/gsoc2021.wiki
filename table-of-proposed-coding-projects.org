@@ -30,7 +30,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[hyperSpec]]                                           | Potential student  | C Beleites, B Hanson, V Gegzna                                                | (possibly python)   |
 | [[bdtools][Agile app development via bdtools]]                   | Need student       | Tomer Gueta, Thiloshon Nagarajah, Guillaume Body, Sarah Valentin, Vijay Barve | NA                  |
 | [[cleanTS][Automated (AutoML) tool to clean univariate time series at microscales]]                   | Potential student       | Neeraj Dhanraj Bokde | NA                  |
-| [[bugRzilla: Helping submitting issues to R]]                   | Potential student       | Lluís Revilla Sancho, Heather Turner | NA                  |
+| [[bugRzilla: Helping submitting issues to R]]                   | [[https://gist.github.com/kpiyush04/18dac612f8641a959297b74d04a77ac4][gist]], [[https://github.com/llrs/bugRzilla][GitHub bugRzilla repo]], [[https://github.com/llrs/bugzilla_viz][GitHub bugzilla_viz repo]], [[https://llrs.github.io/bugzilla_viz/bugRzilla_review.html][Analysis Report]]     | Lluís Revilla Sancho, Heather Turner | NA                  |
 | [[ML and macro diffusion indexes]] | Potential Students | Richard O. Excell, Peter Carl | NA |
 | [[Productionizing `bddashbaord`]] | Need student | Rahul Chauhan, Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | NA |
 | [[Critical efficiency improvements of mcmcse]] | [[https://gist.github.com/kushagragpt99/92cafb195d3e06e04cba5b9a026c48a3][gist]], [[https://github.com/dvats/mcmcse][GitHub repo]] | Dootika Vats, James Flegal | C++ |
