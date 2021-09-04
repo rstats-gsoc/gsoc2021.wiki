@@ -23,7 +23,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Add Conical Optimizer to PortfolioAnalytics]]         | Potential Students | D Martin, P Carl, B Peterson                                                  | NA                  |
 | [[Expected Returns: FactorAnalytics]]                   | Need student       | J Shea, B Peterson, J Mackey, E Biceroglu, S Karla, H Ristov, P Carl          | NA                  |
 | [[mlr3fairness][mlr3fairness: Algorithmic fairness & debiasing]]      | Need student       | Michel Lang, Bernd Bischl, Florian Pfisterer, Sebastian Vollmer               | NA                  |
-| [[Interactive Graphics for ChemoSpec]]                  | Potential student       | Bryan Hanson, Erick Oduniyi                                                   | NA                  |
+| [[Interactive Graphics for ChemoSpec]]                  | [[https://tejasvigupta.github.io/Interactive-graphics-for-ChemoSpec-GSOC2021/][Blog]]      | Bryan Hanson, Erick Oduniyi                                                   | NA                  |
 | [[Enhanced hexbin for ggplot2]]                         | Potential students | T Philips, D Martin, B Peterson, P Carl                                       | NA                  |
 | [[time-dependent-constraints-in-gfpop][Time-dependent constraints in gfpop]]                 | Need student       | G Romano, V Runge                                                           | C++                 |
 | [[Add robust betas to PerformanceAnalytics]]            | Need student       | P Carl, D Martin, B Peterson                                                  | NA                  |
