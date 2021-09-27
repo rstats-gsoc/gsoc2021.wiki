@@ -16,7 +16,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[R Community Explorer: Twitter]]                                | Potential students       | Ben Ubah, Rick Pack, Gergely Daroczi | Javascript          |
 | [[R Conference Events Explorer]]                                | Potential students       | Ben Ubah, Rick Pack, Gergely Daroczi                                                          | Javascript          |
 | [[Improvements to the poorman package]]                 | Potential students       | Nathan Eastwood, J Shea                                                      | NA                  |
-| [[RcppSMC Development]]                                 | Need student       | Adam Johansen, Dirk Eddelbuettel, Leah South                                  | C++, Rcpp           |
+| [[RcppSMC Development]]                                 | [[https://ilyazar.github.io/gsoc2021/][Link to project page]] | Adam Johansen, Dirk Eddelbuettel, Leah South                                  | C++, Rcpp           |
 | [[Addressing bibtex rchck errors]]                      | Need student       | James Balamuta, TBD                                                           | C                   |
 | [[marshal][marshal: Saving and Loading Objects that Otherwise Cannot be Saved or Exported to Parallel Workers]]                 | Need student       | Henrik Bengtsson, TBD                                                         | NA                  |
 | [[matrixStats][matrixStats: Consistent Support for Name Attributes]] | [[https://www.jottr.org/2021/08/23/matrixstats-gsoc-2021/][Blog]]      | Jakob Peder Pettersen, Henrik Bengtsson                                       | C                   |
